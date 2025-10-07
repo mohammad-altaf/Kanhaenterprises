@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FAQ & Contact | Kanha Enterprise</title>
+  <link rel="stylesheet" href="info.css">
+</head>
+<body>
+
+<!-- ================= FAQ & Get in Touch Section ================= -->
+<section class="faq-contact">
+  <div class="container">
+
+    <!-- Left: FAQs -->
+    <div class="faq-section">
+      <h2>Faq’s</h2>
+      
+      <div class="faq-item">
+        <div class="faq-question">
+          <span class="faq-toggle">+</span>
+          <span>What are the key steps in developing a solar power project?</span>
+        </div>
+        <div class="faq-answer">
+          Key steps include site assessment, feasibility study, financing, permits, installation, and commissioning.
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <div class="faq-question">
+          <span class="faq-toggle">+</span>
+          <span>How do I finance a solar power project?</span>
+        </div>
+        <div class="faq-answer">
+          Financing can be through loans, government subsidies, private investors, or PPAs with utilities.
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <div class="faq-question">
+          <span class="faq-toggle">+</span>
+          <span>What permits and approvals are needed for a solar power project?</span>
+        </div>
+        <div class="faq-answer">
+          Typical permits include land approvals, environmental clearances, grid connection approvals, and local municipal permits.
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <div class="faq-question">
+          <span class="faq-toggle">+</span>
+          <span>How do I estimate the cost of a solar power project?</span>
+        </div>
+        <div class="faq-answer">
+          Cost estimation involves evaluating solar panels, inverters, land, installation, and maintenance costs.
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <div class="faq-question">
+          <span class="faq-toggle">+</span>
+          <span>What are Power Purchase Agreements (PPAs)?</span>
+        </div>
+        <div class="faq-answer">
+          A PPA is a contract between a power producer and a purchaser (often a utility or large customer) that outlines the terms of energy sales, including pricing and duration.
+        </div>
+      </div>
+
+    </div>
+
+    <!-- Right: Contact Form -->
+    <div class="contact-form-section">
+      <div class="contact-card">
+        <h2>Have Questions? Feel Free to Contact Us!</h2>
+        <form>
+          <div class="form-group">
+            <label for="fullname">Full Name</label>
+            <input id="fullname" type="text" placeholder="Enter your full name" required>
+          </div>
+          <div class="form-group">
+            <label for="email">Email Address</label>
+            <input id="email" type="email" placeholder="Enter your email address" required>
+          </div>
+          <div class="form-group">
+            <label for="contact">Contact No</label>
+            <input id="contact" type="tel" placeholder="Enter your contact number" required>
+          </div>
+          <div class="form-group">
+            <label for="message">Message</label>
+            <textarea id="message" placeholder="Type your message here..." rows="5" required></textarea>
+          </div>
+          <button type="submit">Send Message</button>
+        </form>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<script>
+// FAQ Toggle
+const faqItems = document.querySelectorAll('.faq-item');
+faqItems.forEach(item => {
+  const question = item.querySelector('.faq-question');
+  const answer = item.querySelector('.faq-answer');
+  const toggle = item.querySelector('.faq-toggle');
+  answer.style.display = 'none';
+  question.addEventListener('click', () => {
+    const isVisible = answer.style.display === 'block';
+    answer.style.display = isVisible ? 'none' : 'block';
+    toggle.textContent = isVisible ? '+' : '−';
+  });
+});
+</script>
+</body>
+</html>

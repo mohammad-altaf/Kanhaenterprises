@@ -1,0 +1,39 @@
+<!-- ======= SIDE MENU ======= -->
+<div class="side-menu-overlay"></div>
+<script>
+  function toggleMenu() {
+    const menu = document.querySelector('.side-menu');
+    const overlay = document.querySelector('.side-menu-overlay');
+    menu.classList.toggle('active');
+    overlay.classList.toggle('active');
+  }
+</script>
+<link rel="stylesheet" href="side menu.css">
+<div class="side-menu">
+  <div class="menu-top">
+    <img src="logo.png" alt="Kanha Enterprises Logo" class="menu-logo">
+    <h3>Your Solar Partner</h3>
+    <button class="connect-btn">Connect Us</button>
+  </div>
+
+  <div class="menu-links">
+    <a href="index.html">Home</a>
+    <a href="about.html">About Us</a>
+    <a href="products.html">Products</a>
+    <a href="services.html">Services</a>
+    <a href="projects.html">Projects</a>
+    <a href="clients.html">Clients</a>
+    <a href="contact.html">Contact</a>
+  </div>
+
+  <div class="menu-social">
+    <a href="#"><i class="fab fa-facebook-f"></i></a>
+    <a href="#"><i class="fab fa-instagram"></i></a>
+    <a href="#"><i class="fab fa-linkedin-in"></i></a>
+  </div>
+</div>
+
+<!-- Hamburger Button -->
+<div class="hamburger" onclick="toggleMenu()">
+  <i class="fas fa-bars"></i>
+</div>

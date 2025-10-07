@@ -1,0 +1,119 @@
+/* ================= FAQ & Contact Section Styling ================= */
+.kanha-faq-contact {
+  padding: 60px 20px;
+  background: #f9f9f9;
+  font-family: Arial, sans-serif;
+}
+
+.kanha-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 40px;
+  max-width: 1200px;
+  margin: auto;
+}
+
+/* Left: FAQ */
+.kanha-faq {
+  flex: 1;
+  min-width: 300px;
+}
+
+.kanha-faq h2 {
+  font-size: 28px;
+  margin-bottom: 20px;
+  color: #333;
+}
+
+.kanha-faq-item {
+  border-bottom: 1px solid #ddd;
+  padding: 15px 0;
+  cursor: pointer;
+}
+
+.kanha-faq-question {
+  display: flex;
+  align-items: center;
+  font-weight: bold;
+  color: #222;
+}
+
+.kanha-faq-toggle {
+  font-size: 20px;
+  margin-right: 10px;
+  color: #007b5e;
+  font-weight: bold;
+}
+
+.kanha-faq-answer {
+  margin-top: 10px;
+  color: #555;
+  font-size: 15px;
+  line-height: 1.6;
+}
+
+/* Right: Contact Form */
+.kanha-contact-form {
+  flex: 1;
+  min-width: 300px;
+}
+
+.kanha-contact-card {
+  background: #fff;
+  padding: 25px;
+  border-radius: 10px;
+  box-shadow: 0px 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+.kanha-contact-card h2 {
+  font-size: 24px;
+  margin-bottom: 20px;
+  color: #007b5e;
+  font-weight: bold;
+  text-align: center;
+}
+
+.kanha-form-group {
+  margin-bottom: 15px;
+}
+
+.kanha-form-group label {
+  display: block;
+  font-size: 14px;
+  font-weight: bold;
+  margin-bottom: 6px;
+  color: #333;
+}
+
+.kanha-form-group input,
+.kanha-form-group textarea {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 15px;
+  outline: none;
+  transition: border-color 0.3s;
+}
+
+.kanha-form-group input:focus,
+.kanha-form-group textarea:focus {
+  border-color: #007b5e;
+}
+
+.kanha-submit-btn {
+  width: 100%;
+  background: #007b5e;
+  color: #fff;
+  font-size: 16px;
+  font-weight: bold;
+  padding: 12px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.kanha-submit-btn:hover {
+  background: #005f46;
+}
