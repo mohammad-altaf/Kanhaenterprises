@@ -1,0 +1,312 @@
+/* ================= Base ================= */
+
+/* ========== GET QUOTE BUTTON ========== */
+#header .navbar ul li:last-child a {
+  color: #000000 !important;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  line-height: 1.6;
+  color: #333;
+}
+h1, h2, h3 { color: #1c4a40; }
+
+/* ================= Intro ================= */
+.kanha-intro {
+  position: relative;
+  width: 100vw;
+  left: 0%;
+  right: 50%;
+  margin-left: -50vw;
+  margin-right: -50vw;
+  height: 70vh;
+  max-height: 600px;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: url("solarimg.jpeg") center/cover no-repeat;
+  color: white;
+  text-align: center;
+}
+
+.kanha-intro::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: linear-gradient(rgba(0, 51, 102, 0.55), rgba(0, 51, 102, 0.55));
+  z-index: 1;
+}
+
+.kanha-intro-content {
+  position: relative;
+  z-index: 2;
+  max-width: 1200px;
+  padding: 0 20px;
+}
+
+.kanha-intro h1 {
+  font-family: 'inter', serif;
+  font-size: 42px;
+  font-weight: 800;
+  color: #FFC72C;
+  margin: 0 0 15px;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  animation: slideInDown 1.2s ease-in-out;
+}
+
+.kanha-intro p {
+  font-size: 18px;
+  font-weight: 500;
+  color: #FFFFFF;
+  margin: 0;
+  animation: fadeInUp 1.8s ease-in-out;
+}
+
+
+.kanha-intro-story { 
+  font-size: 20px; 
+  margin: 20px 0; 
+  color: #FFFFFF;
+  font-weight: 500;
+  animation: fadeInUp 1.8s ease-in-out;
+}
+
+.kanha-intro-highlight { 
+  font-size: 18px; 
+  font-weight: bold;
+  color: #FFC72C;
+  text-shadow: 0 1px 2px rgba(0,0,0,0.5);
+}
+
+.highlight { color: #FFC72C; }
+
+/* ================= Responsive Styles ================= */
+/* Laptop (1200px and below) */
+@media (max-width: 1200px) {
+  .kanha-intro {
+    height: 60vh;
+    max-height: 500px;
+  }
+}
+
+/* Tablet (992px and below) */
+@media (max-width: 992px) {
+  .kanha-intro h1 {
+    font-size: 36px;
+  }
+  
+  .kanha-intro-story {
+    font-size: 18px;
+  }
+}
+
+/* Small Tablet (768px and below) */
+@media (max-width: 768px) {
+  .kanha-intro {
+    height: 50vh;
+    max-height: 400px;
+  }
+  
+  .kanha-intro h1 {
+    font-size: 32px;
+    margin-bottom: 10px;
+  }
+  
+  .kanha-intro-story {
+    font-size: 16px;
+    line-height: 1.5;
+  }
+}
+
+/* Mobile (480px and below) */
+@media (max-width: 480px) {
+  .kanha-intro {
+    height: 40vh;
+    max-height: 350px;
+  }
+  
+  .kanha-intro h1 {
+    font-size: 28px;
+    margin-bottom: 8px;
+  }
+  
+  .kanha-intro-story {
+    font-size: 15px;
+    line-height: 1.4;
+  }
+  
+  .kanha-intro-highlight {
+    font-size: 16px;
+  }
+}
+
+/* ================= Animations ================= */
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes slideInDown {
+  from {
+    opacity: 0;
+    transform: translateY(-30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* ================= Company Overview ================= */
+.company-overview {
+  padding: 60px 0;
+  background-color: #ffffff;
+}
+
+.company-overview .container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+.overview-content {
+  max-width: 900px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.overview-text {
+  font-size: 18px;
+  line-height: 1.8;
+  color: #333333;
+  margin-bottom: 20px;
+}
+
+.overview-highlight {
+  font-size: 20px;
+  font-weight: 600;
+  color: #1a531b;
+  line-height: 1.6;
+}
+
+.highlight {
+  color: #FFC72C;
+  font-weight: 600;
+}
+
+/* ================= Vision & Mission ================= */
+.kanha-vision-mission .kanha-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit,minmax(300px,1fr));
+  gap: 20px;
+  padding: 60px 20px;
+}
+.kanha-vision-mission img { width: 100%; border-radius: 10px; }
+.kanha-vision, .kanha-mission { background: #f9f9f9; padding: 20px; border-radius: 10px; }
+
+/* ================= Services ================= */
+.kanha-services {
+  background: #eefaf3;
+  padding: 60px 20px;
+  text-align: center;
+}
+.kanha-service-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit,minmax(200px,1fr));
+  gap: 20px;
+  margin-top: 30px;
+}
+.kanha-service-cards .kanha-card {
+  background: #fff;
+  padding: 25px;
+  border-radius: 12px;
+  transition: 0.3s;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+.kanha-service-cards .kanha-card:hover { transform: translateY(-10px); }
+.kanha-service-cards i { font-size: 40px; margin-bottom: 15px; color: #007b5e; }
+
+/* ================= Achievements ================= */
+.kanha-achievements {
+  padding: 60px 20px;
+  text-align: center;
+}
+.kanha-achievement-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit,minmax(180px,1fr));
+  gap: 20px;
+  margin-top: 30px;
+}
+.kanha-achievement-cards .kanha-card {
+  background: #fff;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+  transition: 0.3s;
+}
+.kanha-achievement-cards .kanha-card:hover { transform: scale(1.05); }
+
+/* ================= Team ================= */
+.kanha-team {
+  background: #f4f9f4;
+  padding: 60px 20px;
+  text-align: center;
+}
+.kanha-team-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit,minmax(220px,1fr));
+  gap: 20px;
+  margin-top: 30px;
+}
+.kanha-team-member {
+  background: #fff;
+  border-radius: 12px;
+  padding: 20px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+.kanha-team-member img {
+  width: 100%;
+  border-radius: 12px;
+  margin-bottom: 15px;
+}
+
+/* ================= Core Values ================= */
+.kanha-values {
+  padding: 60px 20px;
+  text-align: center;
+}
+.kanha-values-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit,minmax(200px,1fr));
+  gap: 20px;
+  margin-top: 30px;
+}
+.kanha-value {
+  background: #cff2b6;
+  color: #0f0f0f;
+  border-radius: 12px;
+  padding: 25px;
+  transition: 0.3s;
+}
+.kanha-value:hover { background: #fff; }

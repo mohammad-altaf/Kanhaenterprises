@@ -1,0 +1,74 @@
+.about-section {
+    display: grid;
+    /* Define 2 columns of equal width */
+    grid-template-columns: 1fr 1fr;
+    /* Define 2 rows. The height of the rows will be determined by the content. */
+    grid-template-rows: auto auto;
+    /* Let items size to content to avoid overly tall rows */
+    align-items: start;
+    /* Optional: Add some space between the blocks */
+    gap: 0; /* Or a small value if needed */
+    max-width: 1200px; /* Example width for the whole section */
+    margin: 0 auto; /* Center the section */
+}
+
+/* Positioning the blocks explicitly in the 2x2 grid */
+.image-solar {
+    /* Top-Left position (Row 1, Column 1) */
+    grid-area: 1 / 1; 
+}
+
+.text-vision {
+    /* Top-Right position (Row 1, Column 2) */
+    grid-area: 1 / 2;
+    /* Apply styling for the text block, e.g., padding, background color */
+    padding: 20px;
+    background-color: rgb(52, 101, 101);
+    color: white;
+}
+
+.text-mission {
+    /* Bottom-Left position (Row 2, Column 1).
+       Note: The mission text in the image has a colored background. */
+    grid-area: 2 / 1;
+    padding: 20px;
+    background-color: #f7a83d; /* Example color based on the red/orange observed */
+    color: rgb(255, 255, 255); /* Text color for contrast */
+}
+
+.image-people {
+    /* Bottom-Right position (Row 2, Column 2) */
+    grid-area: 2 / 2;
+}
+
+/* Ensure images fill width but don't grow too tall */
+.content-block {
+    height: auto;
+}
+.content-block img {
+    width: 100%;
+    height: auto;
+    /* Ensure the image covers the area without distortion, cropping if necessary */
+    object-fit: cover; 
+    display: block; /* Removes any default bottom spacing */
+}
+
+/* Cap image height to reduce visual height on desktop */
+.image-solar img,
+.image-people img {
+    max-height: 260px; /* adjust as needed */
+}
+
+/* Mobile: stack blocks */
+@media (max-width: 768px) {
+  .about-section {
+    grid-template-columns: 1fr;
+    grid-template-rows: auto auto auto auto;
+  }
+  .image-solar { grid-area: 1 / 1; }
+  .text-vision { grid-area: 2 / 1; }
+  .text-mission { grid-area: 3 / 1; }
+  .image-people { grid-area: 4 / 1; }
+  .content-block { height: auto; }
+  .content-block img { height: auto; max-height: none; }
+}

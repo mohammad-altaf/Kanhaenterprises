@@ -1,0 +1,416 @@
+/* Google Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap');
+
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Header */
+header {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  padding: 20px 5px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  z-index: 1000;
+  transition: background-color 0.4s ease, padding 0.3s ease, box-shadow 0.3s ease;
+  background-color: transparent;
+}
+
+/* Header state after scrolling a little */
+header.scrolled {
+  background-color: rgba(0, 0, 0, 0.9);
+  padding: 12px 50px;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.25);
+  backdrop-filter: saturate(120%) blur(2px);
+}
+
+/* Ensure nav links are visible when scrolled */
+header.scrolled .navbar a {
+  color: white !important;
+  text-shadow: 0 1px 2px rgba(0,0,0,0.5);
+}
+
+.logo {
+  flex: 0 1 auto;
+  font-size: 22px;
+  font-weight: bold;
+  color: white;
+  letter-spacing: 2px;
+  margin-right: 20px;
+}
+
+.navbar {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  margin: 0;
+  max-width: 100%;
+  padding: 0 10px;
+}
+
+.navbar ul {
+  list-style: none;
+  display: flex;
+  gap: 30px;
+  margin: 0;
+  padding: 0;
+  align-items: center;
+}
+
+.navbar a {
+  font-weight: 600;
+  color: #fff;
+  text-decoration: none;
+  font-family: 'Roboto', sans-serif;
+  font-size: 15px;
+  padding: 8px 0;
+  transition: color 0.3s;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  position: relative;
+  white-space: nowrap;
+}
+
+.navbar a:hover {
+  color: #f9d71c;
+  background-color: rgba(255, 255, 255, 0.1);
+}
+
+/* Get Quote button style */
+.navbar ul li:last-child {
+  margin-left: 10px;
+}
+
+.navbar ul li:last-child a,
+.navbar ul li:last-child a:link,
+.navbar ul li:last-child a:visited,
+.navbar ul li:last-child a:hover,
+.navbar ul li:last-child a:active {
+  background-color: #f9d71c;
+  color: #000000 !important;  /* Force black color with !important */
+  font-weight: 600;
+  padding: 8px 16px;  /* Reduced padding */
+  border-radius: 25px;
+  transition: all 0.3s ease;
+  margin-left: 5px;  /* Reduced left margin */
+  font-size: 13px;  /* Slightly smaller font for the button */
+  position: relative;
+  overflow: hidden;
+  z-index: 1;
+  animation: navPulse 2s infinite;  /* Continuous pulse animation */
+  box-shadow: 0 0 0 0 rgba(249, 215, 28, 0.7);
+}
+
+.navbar ul li:last-child a:hover {
+  background-color: #e6c619;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+  animation: none;  /* Stop animation on hover */
+}
+
+/* Navigation button pulse animation */
+@keyframes navPulse {
+  0% {
+    transform: scale(1);
+    box-shadow: 0 0 0 0 rgba(249, 215, 28, 0.7);
+  }
+  70% {
+    transform: scale(1.05);
+    box-shadow: 0 0 0 8px rgba(249, 215, 28, 0);
+  }
+  100% {
+    transform: scale(1);
+    box-shadow: 0 0 0 0 rgba(249, 215, 28, 0);
+  }
+}
+
+/* Header scroll effect */
+header.scrolled {
+  padding: 12px 50px;
+}
+
+/* Responsive adjustments */
+@media (max-width: 1200px) {
+  .navbar a {
+    font-size: 14px;
+    padding: 6px 10px;
+  }
+  
+  .navbar ul li:last-child a {
+    padding: 6px 16px;
+    margin-left: 10px;
+  }
+}
+
+@media (max-width: 992px) {
+  header {
+    padding: 15px 30px;
+  }
+  
+  .navbar ul {
+    gap: 10px;
+  }
+  
+  .navbar a {
+    font-size: 13px;
+    padding: 5px 8px;
+  }
+  
+  .navbar ul li:last-child a {
+    padding: 5px 14px;
+    margin-left: 8px;
+  }
+}
+
+/* Hero Section - Matches contact page banner height */
+.hero {
+  position: relative;
+  width: 100vw;
+  left: 50%;
+  right: 50%;
+  margin-left: -50vw;
+  margin-right: -50vw;
+  height: 70vh;
+  max-height: 600px;
+  margin-top: 0;
+  margin-bottom: 0;
+  color: white;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+
+/* Responsive adjustments */
+@media (max-width: 992px) {
+  .hero {
+    height: 60vh;
+    max-height: 500px;
+  }
+}
+
+@media (max-width: 768px) {
+  .hero {
+    height: 50vh;
+    max-height: 400px;
+  }
+}
+
+@media (max-width: 480px) {
+  .hero {
+    height: 40vh;
+    max-height: 350px;
+  }
+}
+
+#bg-video {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  z-index: -1;
+}
+
+.hero-content {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: left;
+  text-align: left;
+  color: white;
+  padding: 20px;
+}
+
+.hero-content h1 {
+  font-size: 3.5rem;
+  margin-bottom: 1rem;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+}
+
+.hero-content .quote {
+  font-size: 1.5rem;
+  max-width: 800px;
+  text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.7);
+  line-height: 1.4;
+  margin-bottom: 1.5rem;
+}
+
+.hero-cta-button {
+  display: inline;
+  color: #f9d71c;
+  font-size: 1.1rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  text-decoration: none;
+  transition: all 0.3s ease;
+  margin-top: 1rem;
+  letter-spacing: 0.5px;
+  line-height: 1.2;
+  white-space: nowrap;
+  padding: 0;
+  background: none;
+  border: none;
+}
+
+.hero-cta-button:hover {
+  color: #fff;
+  transform: translateY(-2px);
+}
+
+.hero-cta-button:active {
+  transform: translateY(0);
+  opacity: 0.9;
+}
+
+/* Main Title */
+.hero-content h1 {
+  font-size: 60px;
+  font-weight: bold;
+  color: #fff;
+  text-transform: uppercase;
+  letter-spacing: 3px;
+  margin-bottom: 20px;
+  animation: fadeInDown 1.5s ease;
+}
+
+/* Quote */
+.hero-content .quote {
+  font-size: 22px;
+  font-style: italic;
+  animation: fadeInUp 2s ease;
+  color: #f9d71c;
+}
+
+/* Animations */
+@keyframes fadeInDown {
+  from { opacity: 0; transform: translateY(-50px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes fadeInUp {
+  from { opacity: 0; transform: translateY(50px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.slide-in-left {
+  animation: slideInLeft 1.2s cubic-bezier(0.23, 1, 0.32, 1) both;
+}
+
+@keyframes slideInLeft {
+  from {
+    opacity: 0;
+    transform: translateX(-60px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+/* ===== Fixed Enquire Now Button ===== */
+.enquire-btn {
+  position: fixed;
+  right: 1%;
+  top: 50%;
+  transform: translateY(-50%) rotate(-90deg);
+  transform-origin: right center;
+  background-color: #fcb900;
+  color: #000;
+  font-weight: 600;
+  text-transform: uppercase;
+  text-decoration: none;
+  padding: 12px 25px;
+  border-radius: 8px 8px 0 0;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+  transition: all 0.3s ease;
+  z-index: 1000;
+  letter-spacing: 1px;
+}
+
+.enquire-btn:hover {
+  background-color: #000;
+  color: #fff;
+  transform: translateY(-50%) rotate(-90deg) scale(1.05);
+}
+
+
+
+/* Update the header styles for mobile */
+@media (max-width: 768px) {
+  /* Hide the main navigation in mobile */
+  .navbar {
+    display: none;
+  }
+
+  /* Style the header for mobile */
+  #header {
+    background-color: transparent;
+    transition: background-color 0.3s ease;
+    padding: 15px 0;
+  }
+
+  /* Dark background when scrolling */
+  #header.scrolled {
+    background-color: rgba(0, 0, 0, 0.9);
+    padding: 10px 0;
+  }
+
+  /* Position the logo and hamburger menu */
+  .header-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 20px;
+  }
+
+  /* Style the logo in mobile header */
+  .logo img {
+    height: 40px;
+    transition: all 0.3s ease;
+  }
+
+  #header.scrolled .logo img {
+    height: 35px;
+  }
+
+  /* Adjust the hamburger menu position */
+  .hamburger {
+    position: relative;
+    top: 0;
+    right: 0;
+    background: rgba(255, 255, 255, 0.9);
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+  }
+
+  #header.scrolled .hamburger {
+    background: rgba(255, 255, 255, 0.9);
+  }
+
+  .hamburger i {
+    color: #1a531b;
+  }
+
+  /* Ensure side menu overlay is on top of content */
+  .side-menu-overlay {
+    z-index: 998;
+  }
+
+  /* Adjust side menu z-index to appear above header */
+  .side-menu {
+    z-index: 999;
+  }
+}

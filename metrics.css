@@ -1,0 +1,148 @@
+/* Performance Metrics Section */
+.metrics-section {
+  padding: 10px 5%;
+  background: linear-gradient(135deg, #f9f9f9 0%, #f0f7f0 100%);
+  text-align: center;
+  position: relative;
+  overflow: hidden;
+}
+
+.metrics-title {
+  font-size: 1.8rem;
+  color: #1a531b;
+  margin: 20px 0 15px;
+  font-weight: 700;
+  position: relative;
+  display: block;
+  text-align: center;
+  text-transform: capitalize;
+  padding-bottom: 10px;
+}
+
+.metrics-title::after {
+  content: '';
+  position: absolute;
+  width: 60px;
+  height: 3px;
+  background: #1a531b;
+  bottom: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  border-radius: 2px;
+}
+
+.metrics-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 30px;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 20px 0;
+}
+
+.metric-item {
+  background: white;
+  padding: 35px 20px 30px;
+  border-radius: 15px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+  transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+  position: relative;
+  overflow: hidden;
+  border-top: 4px solid #1a531b;
+}
+
+.metric-item:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 15px 35px rgba(0,0,0,0.1);
+}
+
+.metric-icon {
+  font-size: 2rem;
+  color: #1a531b;
+  margin-bottom: 15px;
+  position: relative;
+  display: inline-block;
+  width: 70px;
+  height: 70px;
+  line-height: 70px;
+  background: rgba(26, 83, 27, 0.1);
+  border-radius: 50%;
+  transition: all 0.3s ease;
+}
+
+.metric-item:hover .metric-icon {
+  background: #1a531b;
+  color: white;
+  transform: rotateY(180deg);
+}
+
+.metric-value {
+  font-size: 2rem;
+  font-weight: 800;
+  color: #1a531b;
+  margin: 10px 0 8px;
+  line-height: 1.2;
+  position: relative;
+  display: inline-block;
+}
+
+.metric-value:after {
+  content: '';
+  position: absolute;
+  width: 40px;
+  height: 2px;
+  background: #1a531b;
+  bottom: -8px;
+  left: 50%;
+  transform: translateX(-50%);
+  opacity: 0.5;
+  transition: all 0.3s ease;
+}
+
+.metric-item:hover .metric-value:after {
+  width: 60px;
+  opacity: 1;
+}
+
+.metric-label {
+  font-size: 1.1rem;
+  color: #555;
+  font-weight: 500;
+  margin-top: 15px;
+  position: relative;
+  transition: all 0.3s ease;
+}
+
+.metric-item:hover .metric-label {
+  color: #1a531b;
+  font-weight: 600;
+}
+
+/* Responsive Design */
+@media (max-width: 1024px) {
+  .metrics-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+  }
+}
+
+@media (max-width: 576px) {
+  .metrics-grid {
+    grid-template-columns: 1fr;
+    max-width: 400px;
+    margin: 0 auto;
+  }
+  
+  .metrics-title {
+    font-size: 1.8rem;
+    margin-bottom: 40px;
+  }
+  
+  .metric-value {
+    font-size: 2rem;
+  }
+  
+  .metric-label {
+    font-size: 1rem;
+  }
+}
