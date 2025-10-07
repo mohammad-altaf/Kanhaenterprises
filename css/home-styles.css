@@ -1,0 +1,282 @@
+/* ======= HOME PAGE STYLES ======= */
+/* Ye file home.html ke liye specific styles contain karti hai */
+
+/* ======= BUTTON STYLES ======= */
+/* Button hover effects - Jab aap button par hover karenge to ye effects dikhenge */
+.hero .get-quote-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+  background-color: #ffd95e;
+}
+
+/* Ripple effect - Button par click karne par paani ke tarah effect dikhega */
+.hero .get-quote-btn::after {
+  content: '';
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 5px;
+  height: 5px;
+  background: rgba(255, 255, 255, 0.5);
+  opacity: 0;
+  border-radius: 100%;
+  transform: scale(1, 1) translate(-50%, -50%);
+  transform-origin: 50% 50%;
+}
+
+.hero .get-quote-btn:focus:not(:active)::after {
+  animation: ripple 1s ease-out;
+}
+
+@keyframes ripple {
+  0% {
+    transform: scale(0, 0);
+    opacity: 0.5;
+  }
+  100% {
+    transform: scale(30, 30);
+    opacity: 0;
+  }
+}
+
+/* Enquire button ke styles */
+.hero .enquire-btn {
+  background-color: rgb(160, 221, 110);
+  color: rgb(20, 19, 19);
+  border: 2px solid black;
+  display: inline-block;
+  padding: 12px 30px;
+  margin: 10px;
+  border-radius: 30px;
+  text-decoration: none;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+.hero .get-quote-btn:hover {
+  background-color: #a8dfc6;
+  border-color: #2d6a4f;
+}
+
+.hero .enquire-btn:hover {
+  background-color: rgba(255, 255, 255, 0.1);
+}
+
+/* ======= MOBILE RESPONSIVE STYLES ======= */
+/* Chhote devices ke liye responsive styles */
+@media (max-width: 768px) {
+  .hero {
+    height: 70vh;
+    max-height: 600px;
+  }
+  
+  .hero h1 {
+    font-size: 2.5rem !important;
+  }
+  
+  .hero .quote {
+    font-size: 1.2rem !important;
+  }
+  
+  .hero .get-quote-btn, 
+  .hero .enquire-btn {
+    width: 80% !important;
+    text-align: center;
+    margin: 10px auto !important;
+    display: block !important;
+  }
+}
+
+/* Animation for FAQ items */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.animate-on-scroll {
+  animation: fadeIn 1s ease-out;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+  margin-bottom: 40px;
+}
+
+/* Additional responsive styles for contact bottom section */
+.contact-bottom h2 {
+  margin: 0;
+  padding: 15px 0;
+  font-size: 1.3rem;
+  color: #333;
+}
+
+/* Blinking arrow animation */
+@keyframes blink {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.5; }
+}
+
+.blink-arrow {
+  display: inline-block;
+  animation: blink 1.5s infinite;
+  margin-left: 10px;
+}
+
+/* ======= HERO SECTION ======= */
+/* Hero section ke styles - Yeh website ka sabse upar wala hissa hai */
+.hero {
+  position: relative;
+  width: 100vw;
+  left: 50%;
+  right: 50%;
+  margin-left: -50vw;
+  margin-right: -50vw;
+  height: 70vh;
+  max-height: 600px;
+  margin-top: 0;
+  margin-bottom: 0;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Background video ke styles */
+#bg-video {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  min-width: 100%;
+  min-height: 100%;
+  width: auto;
+  height: auto;
+  transform: translate(-50%, -50%);
+  z-index: 1;
+  object-fit: cover;
+}
+
+/* Hero content ke andar ka content */
+.hero-content {
+  position: relative;
+  z-index: 2;
+  padding: 0 20px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+/* Hero section ka main heading */
+.hero h1 {
+  font-size: 3.5rem;
+  margin-bottom: 1rem;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+}
+
+/* Hero section ka quote text */
+.hero .quote {
+  font-size: 1.5rem;
+  margin-bottom: 2rem;
+  text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.5);
+}
+
+/* Get Quote button ke styles */
+.hero .get-quote-btn {
+  display: inline-block;
+  padding: 12px 30px;
+  margin: 10px;
+  border-radius: 30px;
+  text-decoration: none;
+  font-weight: 600;
+  transition: all 0.3s ease;
+  background-color: #FFC72C;
+  color: rgb(13, 12, 12);
+  border: 2px solid #1a3423;
+  width: auto;
+  text-align: left;
+  white-space: nowrap;
+  position: relative;
+  overflow: hidden;
+  z-index: 1;
+  transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+  animation: pulse 2s infinite;
+}
+
+/* Pulse animation for buttons */
+@keyframes pulse {
+  0% {
+    transform: scale(1);
+    box-shadow: 0 0 0 0 rgba(255, 199, 44, 0.7);
+  }
+  70% {
+    transform: scale(1.05);
+    box-shadow: 0 0 0 10px rgba(255, 199, 44, 0);
+  }
+  100% {
+    transform: scale(1);
+    box-shadow: 0 0 0 0 rgba(255, 199, 44, 0);
+  }
+}
+
+/* Hover effect for buttons */
+.hero .get-quote-btn:hover {
+  background-color: #1a3423;
+  color: #fff;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+/* ====== CONTACT BOTTOM SECTION ====== */
+/* Contact info section ke styles - Neeche wala contact number wala section */
+.contact-bottom {
+  padding: 20px 0;
+  text-align: center;
+  margin: 0;
+  width: 100%;
+  background: #f8f9fa;
+  position: relative;
+  overflow: hidden;
+  font-size: 1.2rem;
+  color: #333;
+  box-shadow: 0 -2px 10px rgba(0, 0, 0, 0.1);
+}
+
+/* Blinking arrow animation */
+.blink-arrow {
+  display: inline-block;
+  animation: blink 1.5s infinite;
+  margin-left: 10px;
+}
+
+@keyframes blink {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.5; }
+}
+
+/* ====== RESPONSIVE STYLES ====== */
+/* Chhote devices ke liye responsive styles */
+@media (max-width: 768px) {
+  .hero h1 {
+    font-size: 2.5rem;
+  }
+  
+  .hero .quote {
+    font-size: 1.2rem;
+  }
+  
+  .hero .get-quote-btn {
+    width: 80%;
+    text-align: center;
+    margin: 10px auto;
+  }
+  
+  .contact-bottom {
+    font-size: 1rem;
+  }
+}
+
+/* Bade devices ke liye additional styles */
+@media (min-width: 1200px) {
+  .hero h1 {
+    font-size: 4rem;
+  }
+  
+  .hero .quote {
+    font-size: 1.8rem;
+  }
+}

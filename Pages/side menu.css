@@ -1,0 +1,131 @@
+/* ======= HAMBURGER MENU ======= */
+.hamburger {
+    position: fixed;
+    top: 15px;
+    right: 20px;
+    background: #ffffff;
+    border-radius: 6px;
+    padding: 10px;
+    box-shadow: 0 3px 8px rgba(0,0,0,0.2);
+    cursor: pointer;
+    z-index: 1001;
+    display: none;
+  }
+  .hamburger i {
+    font-size: 1.5rem;
+    color: #1a531b;
+  }
+  
+  /* Overlay */
+  .side-menu-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0,0,0,0.4);
+    opacity: 0;
+    visibility: hidden;
+    transition: all 0.3s ease;
+    z-index: 999;
+  }
+  
+  /* Side Menu Container */
+  .side-menu {
+    position: fixed;
+    top: 0;
+    right: -280px;
+    width: 280px;
+    height: 100%;
+    background: #fff;
+    box-shadow: -2px 0 10px rgba(0,0,0,0.2);
+    transition: right 0.4s ease;
+    z-index: 1000;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+  }
+  
+  /* Top Green Section */
+  .menu-top {
+    background: #d8f3dc;
+    text-align: center;
+    padding: 40px 20px;
+  }
+  .menu-logo {
+    width: 80px;
+    margin-bottom: 10px;
+  }
+  .menu-top h3 {
+    color: #1a531b;
+    margin-bottom: 15px;
+    font-weight: 600;
+  }
+  .connect-btn {
+    background: #1a531b;
+    color: #fff;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 25px;
+    cursor: pointer;
+    font-weight: 500;
+    transition: 0.3s;
+  }
+  .connect-btn:hover {
+    background: #2d6a4f;
+  }
+  
+  /* Menu Links */
+  .menu-links {
+    display: flex;
+    flex-direction: column;
+    padding: 20px;
+  }
+  .menu-links a {
+    text-decoration: none;
+    color: #1a1a1a;
+    padding: 12px 0;
+    font-weight: 500;
+    border-bottom: 1px solid #eee;
+    transition: 0.3s;
+  }
+  .menu-links a:hover {
+    color: #2d6a4f;
+  }
+  
+  /* Social Icons */
+  .menu-social {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    padding: 20px;
+    border-top: 1px solid #eee;
+  }
+  .menu-social a {
+    color: #1a531b;
+    font-size: 1.3rem;
+    transition: 0.3s;
+  }
+  .menu-social a:hover {
+    color: #2d6a4f;
+  }
+  
+  /* Active States */
+  .side-menu.active {
+    right: 0;
+  }
+  .side-menu-overlay.active {
+    opacity: 1;
+    visibility: visible;
+  }
+  
+  /* Show hamburger only on mobile */
+  @media (max-width: 768px) {
+    .hamburger {
+      display: block;
+    }
+    
+    .navbar {
+      display: none;
+    }
+  }

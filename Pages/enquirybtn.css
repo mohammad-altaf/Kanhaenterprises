@@ -1,0 +1,104 @@
+    /* Enqurie btn code */
+    .contact-banner .enquire-btn {
+      background-color: rgb(160, 221, 110);
+      color: rgb(20, 19, 19);
+      border: 2px solid black;
+    }
+
+    .contact-banner .get-quote-btn:hover {
+      background-color: #a8dfc6;
+      border-color: #2d6a4f;
+    }
+
+    .contact-banner .enquire-btn:hover {
+      background-color: rgba(255, 255, 255, 0.1);
+    }
+    .contact-banner .enquire-btn {
+      display: inline-block;
+      padding: 12px 30px;
+      margin: 10px;
+      border-radius: 30px;
+      text-decoration: none;
+      font-weight: 600;
+      transition: all 0.3s ease;
+    }
+
+    /**/
+        /* Enqurie btn code */
+        .clients-banner .enquire-btn {
+            background-color: rgb(160, 221, 110);
+            color: rgb(20, 19, 19);
+            border: 2px solid black;
+          }
+      
+          .clients-banner .get-quote-btn:hover {
+            background-color: #a8dfc6;
+            border-color: #2d6a4f;
+          }
+      
+          .clients-banner .enquire-btn:hover {
+            background-color: rgba(255, 255, 255, 0.1);
+          }
+          .clients-banner .enquire-btn {
+            display: inline-block;
+            padding: 12px 30px;
+            margin: 10px;
+            border-radius: 30px;
+            text-decoration: none;
+            font-weight: 600;
+            transition: all 0.3s ease;
+          }
+
+          /**/
+
+              /* Enqurie btn code */
+    .project-banner .enquire-btn {
+        background-color: rgb(160, 221, 110);
+        color: rgb(20, 19, 19);
+        border: 2px solid black;
+      }
+  
+      .project-banner .get-quote-btn:hover {
+        background-color: #a8dfc6;
+        border-color: #2d6a4f;
+      }
+  
+      .project-banner .enquire-btn:hover {
+        background-color: rgba(255, 255, 255, 0.1);
+      }
+      .project-banner .enquire-btn {
+        display: inline-block;
+        padding: 12px 30px;
+        margin: 10px;
+        border-radius: 30px;
+        text-decoration: none;
+        font-weight: 600;
+        transition: all 0.3s ease;
+      }
+
+      /*
+    /* Enqurie btn code */
+    .kanha-intro .enquire-btn {
+        background-color: rgb(160, 221, 110);
+        color: rgb(20, 19, 19);
+        border: 2px solid black;
+      }
+  
+      .kanha-intro .get-quote-btn:hover {
+        background-color: #a8dfc6;
+        border-color: #2d6a4f;
+      }
+  
+      .kanha-intro .enquire-btn:hover {
+        background-color: rgba(255, 255, 255, 0.1);
+      }
+      .kanha-intro .enquire-btn {
+        display: inline-block;
+        padding: 12px 30px;
+        margin: 10px;
+        border-radius: 30px;
+        text-decoration: none;
+        font-weight: 600;
+        transition: all 0.3s ease;
+      }
+    

@@ -1,0 +1,446 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <!-- Meta tags for character encoding and responsive design -->
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Services | Kanha Enterprise</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  
+  <!-- CSS Files -->
+  <link rel="stylesheet" href="header.css">
+  <link rel="stylesheet" href="metrics.css">
+  <link rel="stylesheet" href="contact.css">
+  <link rel="stylesheet" href="sidemenu.css">
+  
+  <!-- External Libraries -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  
+  <!-- JavaScript Files -->
+  <script src="hamburger-menu.js" defer></script>
+  <script src="script.js" defer></script>
+</head>
+<body>
+<!-- ================= HEADER SECTION =================
+     Yeh hamara website ka top navigation bar hai jo har page par same rahega -->
+<header id="header">
+    <div class="logo">
+      <img src="KE LOGO.png" alt="KANHA ENTERPRISE Logo" style="height:70px;">
+    </div>
+    <nav class="navbar">
+      <ul>
+        <li><a href="../index.html">Home</a></li>
+        <li><a href="aboutUs.html">About Us</a></li>
+        <li><a href="product.html">Products</a></li>
+        <li><a href="serviceo.html">Services</a></li>
+        <li><a href="projects.html">Projects</a></li>
+        <li><a href="client.html">Clients</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="contact.html" class="quote-btn">Get Quote</a></li>
+      </ul>
+    </nav>
+    
+    <!-- Hamburger Button -->
+    <div class="hamburger" onclick="toggleMenu()">
+      <i class="fas fa-bars"></i>
+    </div>
+  </header>
+
+  <!-- ================= SIDE MENU =================
+       Mobile view ke liye side menu jo toggle hoga -->
+  <div class="side-menu-overlay"></div>
+  <div class="side-menu">
+    <div class="side-logo">
+    <img src="KE LOGO.png" alt="KANHA ENTERPRISE Logo" style="height:70px; margin-bottom: 15px;">
+    </div>
+    <h3 class="side-menu-subheading">Your Trusted Partner in Quality</h3>
+    <a href="#contact-form" class="get-in-touch-btn" onclick="toggleMenu()">Get in Touch</a>
+    <ul>
+      <li><a href="../index.html">Home</a></li>
+      <li><a href="aboutUs.html">About Us</a></li>
+      <li><a href="product.html">Products</a></li>
+      <li><a href="serviceo.html">Services</a></li>
+      <li><a href="projects.html">Projects</a></li>
+      <li><a href="client.html">Clients</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+    <div class="menu-social">
+      <a href="#"><i class="fab fa-facebook-f"></i></a>
+      <a href="#"><i class="fab fa-instagram"></i></a>
+      <a href="#"><i class="fab fa-linkedin-in"></i></a>
+    </div>
+  </div>
+
+<!-- ========== SERVICES PAGE ==========
+     Is page par hum apne sabhi services ke baare mein batate hain -->
+
+<!-- Top Banner with overlay text -->
+<div class="contact-banner">
+  <img src="banner.jpg" alt="Services Banner">
+  <div class="banner-overlay">
+    <h1>OUR SERVICES</h1>
+    <p>Comprehensive EPC, O&M, and Renewable Project Solutions</p>
+    <link rel="stylesheet" href="enquirybtn.css">
+    <a href="contact.html" class="enquire-btn">Enquire Now</a>
+  </div>
+</div>
+<section class="services-page">
+    <link rel="stylesheet" href="serviceo.css">
+
+  <!-- Top Heading - Services page ka main heading -->
+  <div class="services-header">
+    <h1>Exploring Our Range of Offerings</h1>
+    <p>Offered Services</p>
+  </div>
+
+  <div class="services-container">
+    <!-- Left Side: Services ki list accordion format mein -->
+    <div class="services-left">
+
+      <!-- Pehla service item - Renewable Project Development -->
+      <div class="service-item">
+        <div class="service-title">
+          <h3>Renewable Project Development</h3>
+          <span class="arrow">&#9654;</span>
+        </div>
+        <div class="service-content">
+          <p>
+            At Kanha Enterprises, we provide end-to-end services in renewable energy project development.
+            From feasibility studies and site assessment to planning, design, and execution, we handle
+            every stage with precision. Our team evaluates solar potential, wind patterns, land suitability,
+            and grid connectivity while ensuring compliance with regulatory standards.  
+          </p>
+        </div>
+      </div>
+
+      <!-- Doosra service item - Transmission Lines and Substations -->
+      <div class="service-item">
+        <div class="service-title">
+          <h3>Transmission Lines and Substations</h3>
+          <span class="arrow">&#9654;</span>
+        </div>
+        <div class="service-content">
+          <p>
+            Kanha Enterprises has extensive experience in the design, construction, and maintenance of
+            transmission lines and substations. We manage projects of all scales, ensuring smooth and
+            reliable transmission of electricity from renewable sources to end users.  
+          </p>
+        </div>
+      </div>
+
+      <!-- Teesra service item - EPC Projects -->
+      <div class="service-item">
+        <div class="service-title">
+          <h3>Engineering, Procurement, and Construction (EPC) Projects</h3>
+          <span class="arrow">&#9654;</span>
+        </div>
+        <div class="service-content">
+          <p>
+            We deliver complete EPC services on a turnkey basis—from initial design to final commissioning.
+            Our skilled management ensures smooth coordination with stakeholders, timely delivery, and
+            strict quality standards.  
+          </p>
+        </div>
+      </div>
+
+      <!-- Chautha service item - Operations and Maintenance -->
+      <div class="service-item">
+        <div class="service-title">
+          <h3>Operations and Maintenance (O&M)</h3>
+          <span class="arrow">&#9654;</span>
+        </div>
+        <div class="service-content">
+          <p>
+            We provide comprehensive O&M services for renewable projects, including preventive maintenance,
+            quick troubleshooting, and advanced monitoring tools to optimize asset performance and minimize downtime.  
+          </p>
+        </div>
+      </div>
+
+      <!-- Paanchva service item - Pre-Development Solutions -->
+      <div class="service-item">
+        <div class="service-title">
+          <h3>Pre-Development Solutions</h3>
+          <span class="arrow">&#9654;</span>
+        </div>
+        <div class="service-content">
+          <p>
+            We offer complete pre-development support: site identification, feasibility analysis, resource
+            assessment, and regulatory compliance, enabling clients to minimize risks early in the lifecycle.  
+          </p>
+        </div>
+      </div>
+
+      <!-- Chhatha service item - Consulting and Advisory -->
+      <div class="service-item">
+        <div class="service-title">
+          <h3>Consulting and Advisory Services</h3>
+          <span class="arrow">&#9654;</span>
+        </div>
+        <div class="service-content">
+          <p>
+            Our consulting services provide strategic guidance, market insights, project planning, financing,
+            and regulatory compliance expertise to help clients successfully navigate renewable energy projects.  
+          </p>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- Right Side: Service related image -->
+    <div class="services-right">
+      <img src="project2.jpg" alt="Solar Services">
+    </div>
+  </div>
+</section>
+
+
+
+<script>
+  // ====== ACCORDION FUNCTIONALITY ======
+  // Ye script service items ko accordion ki tarah toggle karne ke liye use hota hai
+  const serviceItems = document.querySelectorAll('.service-item');
+
+  // Har service item par click event listener add karna
+  serviceItems.forEach(item => {
+    item.querySelector('.service-title').addEventListener('click', () => {
+      // Active class toggle karega - agar hai to hata dega, nahi to daal dega
+      item.classList.toggle('active');
+    });
+  });
+</script>
+
+<!-- ========== WHY CHOOSE US SECTION ==========
+     Is section mein hum batate hain ki aapko humein kyun choose karna chahiye -->
+<section class="why-choose">
+  <link rel="stylesheet" href="choose.css">
+  <h2 class="metrics-title">Why Choose Us?</h2>
+  <div class="why-container">
+    <!-- Left Side: Image - Ek visual representation ke liye image -->
+    <div class="why-left">
+      <img src="project3.jpg" alt="Solar Energy">
+    </div>
+
+    <!-- Middle: Icons - Har feature ke saamne checkmark icons -->
+    <div class="why-icons">
+      <span class="icon">&#10003;</span>
+      <span class="icon">&#10003;</span>
+      <span class="icon">&#10003;</span>
+      <span class="icon">&#10003;</span>
+    </div>
+
+    <!-- Right Side: Features List - Humare mukhya gunon ki list -->
+    <div class="why-right">
+      <div class="feature">
+        <h3>Expertise in Renewable Energy</h3>
+        <p>Kanha Enterprises has emerged as a trusted name in the renewable energy sector, delivering complete solutions ranging from project development to EPC (Engineering, Procurement, and Construction). Backed by years of experience and a skilled team of professionals, we ensure every project is executed with top-quality standards and efficiency.</p>
+      </div>
+
+      <div class="feature">
+        <h3>Comprehensive Service Portfolio</h3>
+        <p>Our wide range of services covers engineering, procurement, and construction of transmission lines, solar parks, wind farms, along with operations and maintenance support. This diverse portfolio enables us to provide end-to-end solutions for varied energy infrastructure requirements.</p>
+      </div>
+
+      <div class="feature">
+        <h3>Proven Track Record</h3>
+        <p>With more than 3000 MW of land acquisition and project development completed, and an active pipeline of over 8000 MW in renewable energy projects, Kanha Enterprises has consistently delivered large-scale and successful projects. Our expertise guarantees dependability and excellence at every stage.</p>
+      </div>
+
+      <div class="feature">
+        <h3>Strong Industry Recognition</h3>
+        <p>Our unwavering commitment to quality and innovation has earned us recognition and trust across the energy sector, further strengthening our reputation as a reliable and forward-looking company.</p>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- ========== WHY CHOOSE US SECTION (PART 2) ==========
+     Yeh section hamare additional features aur qualities ko highlight karta hai -->
+<section class="why-choose">
+  <link rel="stylesheet" href="choose.css">
+  <div class="why-container">
+    <!-- Left Side: Image - Ek aur visual representation -->
+    <div class="why-left">
+      <img src="why-choose-1.jpeg" alt="Solar Energy">
+    </div>
+
+    <!-- Middle: Icons - Har naye feature ke liye checkmark -->
+    <div class="why-icons">
+      <span class="icon">&#10003;</span>
+      <span class="icon">&#10003;</span>
+      <span class="icon">&#10003;</span>
+      <span class="icon">&#10003;</span>
+    </div>
+
+    <!-- Right Side: Additional Features - Hamare khaas gun aur visheshtaayein -->
+    <div class="why-right">
+      <div class="feature">
+        <h3>Commitment to Quality</h3>
+        <p>Kanha Enterprises upholds the highest standards of quality, backed by ISO 14001:2015, ISO 9001:2015, and ISO 45001:2018 certifications. These accreditations reflect our strict compliance with international standards and ensure outstanding performance across all our projects.</p>
+      </div>
+
+      <div class="feature">
+        <h3>Innovation and Sustainability</h3>
+        <p>We are driven by innovation in the renewable energy sector, constantly embracing advanced technologies to support sustainable growth. Our projects play a key role in lowering carbon emissions and promoting clean energy in line with global sustainability objectives.</p>
+      </div>
+
+      <div class="feature">
+        <h3>Strategic Growth and Expansion</h3>
+        <p>As part of our expansion strategy, Kanha Enterprises is stepping into the Independent Power Producer (IPP) domain. With a vision to develop over 1 GW of renewable projects in the next three years, we aim to strengthen India’s energy security and contribute to sustainable progress nationwide.</p>
+      </div>
+
+      <div class="feature">
+        <h3>Customer-Centric Approach</h3>
+        <p>At Kanha Enterprises, we put our clients at the center of everything we do, offering customized solutions that maximize efficiency and value. Our customer-first approach ensures project delivery that consistently meets—and often surpasses—expectations.</p>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- ================= PERFORMANCE OVERVIEW =================
+     Yahan par hum apne performance metrics aur statistics dikhate hain -->
+<section class="services-overview">
+  <div class="container">
+    <!-- Performance metrics ke cards - Numbers aur statistics ke saath -->
+    <h2 class="metrics-title">Performance Overview</h2>
+    <div class="cards-grid">
+      <div class="card">
+        <div class="card-icon">
+          <i class="fas fa-project-diagram"></i>
+        </div>
+        <h3>50+ Projects Completed</h3>
+      </div>
+      <div class="card">
+        <div class="card-icon">
+          <i class="fas fa-solar-panel"></i>
+        </div>
+        <h3>500+ kW Installed Capacity</h3>
+      </div>
+      <div class="card">
+        <div class="card-icon">
+          <i class="fas fa-map-marked-alt"></i>
+        </div>
+        <h3>Operating in 10+ Districts</h3>
+      </div>
+      <div class="card">
+        <div class="card-icon">
+          <i class="fas fa-leaf"></i>
+        </div>
+        <h3>1000+ Tons CO₂ Offset</h3>
+      </div>
+      <div class="card">
+        <div class="card-icon">
+          <i class="fas fa-chart-line"></i>
+        </div>
+        <h3>ROI: 3–4 Years</h3>
+      </div>
+    </div>
+
+    <!-- CERTIFICATIONS & PARTNERSHIPS -->
+    <h2 class="metrics-title">Certifications & Partnerships</h2>
+    <div class="cert-partners">
+      <div class="cert-item">
+        <img src="90001.png" alt="Certification" class="cert-logo">
+        <span class="cert-name">ISO 9001</span>
+      </div>
+      <div class="cert-item">
+        <img src="—Pngtree—iso 14001 certified company logo_8540372.png" alt="Certification" class="cert-logo">
+        <span class="cert-name">ISO 14001</span>
+      </div>
+      <div class="cert-item">
+        <img src="png45001.png" alt="Certification" class="cert-logo">
+        <span class="cert-name">ISO 45001</span>
+      </div>
+      <div class="cert-item">
+        <img src="mahindra.jpeg" alt="Certification" class="cert-logo">
+        <span class="cert-name">Mahindra Solarize</span>
+      </div>
+      <div class="cert-item">
+        <img src="UTL.png" alt="Certification" class="cert-logo">
+        <span class="cert-name">UTL</span>
+      </div>
+      <div class="cert-item">
+        <img src="ecofy.png" alt="Certification" class="cert-logo">
+        <span class="cert-name">Ecofy Partnerships</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!----Footer Section page--->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>KANHA ENTERPRISE Footer</title>
+  <link rel="stylesheet" href="footer.css">
+  <!-- FontAwesome for icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+
+  <!-- Footer Section -->
+  <footer class="footer">
+    <div class="footer-overlay">
+      <div class="footer-container">
+        
+        <!-- Company Info -->
+        <div class="footer-about">
+          <h2>KANHA ENTERPRISE</h2>
+          <p>KANHA ENTERPRISE is one of the emerging Renewable Energy developer players in India catering to the country’s top renewable corporates.</p>
+
+          <div class="footer-socials">
+            <a href="https://facebook.com/kanhaenterprise" class="social-circle" target="_blank" rel="noopener" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+            <a href="https://instagram.com/kanhaenterprise" class="social-circle" target="_blank" rel="noopener" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+            <a href="https://x.com/kanhaenterprise" class="social-circle" target="_blank" rel="noopener" aria-label="X"><i class="fab fa-x-twitter"></i></a>
+            <a href="https://linkedin.com/company/kanhaenterprise" class="social-circle" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+          </div>
+        </div>
+
+
+        <!-- Useful Links -->
+        <div class="footer-links">
+          <h3>Useful Links</h3>
+          <ul>
+            <li><a href="#">Home</a></li>
+            <li><a href="#">Blog</a></li>
+            <li><a href="#">About Us</a></li>
+            <li><a href="#">Services</a></li>
+            <li><a href="#">Clients</a></li>
+            <li><a href="#">Contact</a></li>
+            <li><a href="#">Renewable Energy</a></li>
+          </ul>
+        </div>
+
+        <!-- Contact Info -->
+        <div class="footer-contact">
+          <h3>Our Office</h3>
+          <p>Central Plaza Colony, Kaastubra Nagar, Ratlam, Madhya Pradesh, India</p>
+          <p>PIN: 457001</p>
+          <p><i class="fa-solid fa-phone"></i> +91-700075898</p>
+          <p><i class="fa-solid fa-envelope"></i> info@kanhaenterprise.in</p>
+        </div>
+
+      </div>
+
+      <div class="footer-bottom">
+        <p>© 2025 KANHA ENTERPRISE. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>
+
+
+
+
+
+

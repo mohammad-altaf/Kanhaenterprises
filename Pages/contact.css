@@ -1,0 +1,578 @@
+/* ========== GET QUOTE BUTTON ========== */
+#header .navbar ul li:last-child a {
+  color: #000000 !important;
+}
+
+/* ========== GENERAL STYLES ========== */
+html, body {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  max-width: 100%;
+  overflow-x: hidden;
+  font-family: "Segoe UI", sans-serif;
+  background: #f9f9f9;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+/* Header - Transparent to Dark on Scroll */
+#header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  width: 100%;
+  padding: 20px 5%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: transparent;
+  z-index: 1000;
+  transition: all 0.4s ease;
+  box-sizing: border-box;
+}
+
+/* Dark header when scrolled */
+#header.scrolled {
+  background: rgba(0, 0, 0, 0.95);
+  padding: 12px 5%;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+  backdrop-filter: blur(8px);
+}
+
+/* Ensure white text on transparent background */
+#header:not(.scrolled) .navbar li a {
+  color: #ffffff;
+  text-shadow: 0 1px 3px rgba(0, 0, 0, 0.3);
+}
+
+#header:not(.scrolled) .navbar li a:hover {
+  color: #FFC72C;
+  text-shadow: none;
+}
+
+.logo img {
+  height: 70px;
+}
+
+.navbar ul {
+  list-style: none;
+  display: flex;
+  gap: 30px;
+  margin: 0;
+  padding: 0;
+}
+
+.navbar li a {
+  font-weight: 600;
+  color: #fff;
+  transition: color 0.3s;
+}
+
+.navbar li a:hover {
+  color: #007BFF;
+}
+
+/* ===== Contact Top Banner ===== */
+.contact-banner {
+  position: relative;
+  width: 100vw;
+  left: 0%;
+  right: 50%;
+  margin-left: -50vw;
+  margin-right: -50vw;
+  height: 70vh;
+  max-height: 600px;
+  margin: 0;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+@media (max-width: 992px) {
+  .contact-banner {
+    height: 60vh;
+    max-height: 500px;
+  }
+  
+  .contact-banner .banner-overlay h1 {
+    font-size: 32px;
+  }
+  
+  .contact-banner .banner-overlay p {
+    font-size: 16px;
+  }
+}
+
+@media (max-width: 768px) {
+  .contact-banner {
+    height: 50vh;
+    max-height: 400px;
+    margin-top: 0;
+  }
+}
+
+@media (max-width: 480px) {
+  .contact-banner {
+    height: 40vh;
+    max-height: 350px;
+  }
+  
+  .contact-banner .banner-overlay h1 {
+    font-size: 28px;
+  }
+  
+  .contact-banner .banner-overlay p {
+    font-size: 15px;
+    padding: 0 10px;
+  }
+}
+
+.contact-banner img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  filter: brightness(0.7);
+}
+
+.contact-banner .banner-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(rgba(0, 51, 102, 0.55), rgba(0, 51, 102, 0.55));
+  color: #FFC72C;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 0 5%;
+  animation: fadeIn 1.5s ease-in-out;
+
+}
+
+.contact-banner .banner-overlay h1 {
+  font-family: 'inter', serif; 
+  font-size: 42px;
+  font-weight: 800;
+  margin: 0 0 10px;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+  animation: slideInDown 1.2s ease-in-out;
+
+}
+
+.contact-banner .banner-overlay p {
+  font-size: 18px;
+  font-weight: 600;
+  margin: 0;
+  color: white;
+  animation: fadeInUp 1.8s ease-in-out;
+
+}
+
+/* Contact Section */
+.contact-section {
+  padding: 40px 5%;
+  box-sizing: border-box;
+  max-width: 1400px;
+  margin: 0 auto;
+  width: 100%;
+  overflow: hidden;
+}
+
+/* In contact.css */
+.contact-banner {
+  margin-bottom: 0;  /* Remove any bottom margin */
+}
+
+.contact-section {
+  margin-top: 1%;  /* Remove any top margin */
+  padding-top: 0; /* Remove top padding if any */
+}
+
+/* Top Heading */
+.contact-top {
+  padding: 20px 0;
+  text-align: center;
+  margin: 0;
+  width: 100%;
+  background: #f8f9fa; /* Light gray background */
+  position: relative;
+  overflow: hidden;
+  animation: fadeIn 1s ease-out;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+  margin-bottom: 40px;
+  
+}
+
+.contact-top::after {
+  content: '•••';
+  display: block;
+  color: #1a6b32; /* Yellow color to match your theme */
+  font-size: 24px;
+  letter-spacing: 5px;
+  margin-top: 15px;
+  line-height: 0;
+}
+
+.contact-top h2 {
+  font-family: 'roboto-slab', serif;
+  font-size: 22px;
+  font-weight: 700;
+  color: #141313;
+  margin: 0 auto;
+  padding: 0 20px;
+  line-height: 1.4;
+  position: relative;
+  display: block;
+  max-width: 1200px;
+}
+
+.blink-arrow {
+  color: rgb(130, 207, 145);
+  animation: blink 1s infinite;
+  display: inline-block;
+  margin: 0 5px;
+}
+
+@keyframes blink {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.5; }
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .contact-top {
+    padding: 15px 10px;
+  }
+  
+  .contact-top h2 {
+    font-size: 18px;
+    padding: 0 10px;
+  }
+  
+  .contact-top::after {
+    font-size: 20px;
+    margin-top: 10px;
+  }
+}
+
+/* Main Grid */
+.contact-container {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 30px;
+  align-items: start;
+  animation: fadeInUp 1.8s ease-in-out;
+}
+
+@media (max-width: 992px) {
+  .contact-container {
+    gap: 25px;
+  }
+}
+
+@media (max-width: 768px) {
+  .contact-container {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+}
+
+/* Left Info */
+.contact-info h3 {
+  font-size: 22px;
+  font-weight: 700;
+  margin: 20px 0 10px;
+  color: #111;
+}
+
+.contact-info p {
+  font-size: 16px;
+  color: #444;
+  margin-bottom: 8px;
+  line-height: 1.6;
+}
+
+.contact-info .email {
+  font-size: 18px;
+  font-weight: 700;
+  margin-top: 10px;
+}
+
+.italic-text {
+  font-style: italic;
+  font-size: 15px;
+  margin-top: 15px;
+  color: #333;
+  line-height: 1.6;
+}
+
+.social-icons {
+  margin-top: 18px;
+}
+
+.social-icons a {
+  display: inline-block;
+  margin-right: 16px;
+  font-size: 26px;
+  color: #555;
+  transition: transform 0.3s ease, color 0.3s ease;
+}
+
+.social-icons a:hover {
+  transform: scale(1.3);
+  color: #007BFF;
+}
+
+.logo-wrap {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 12px 0 16px;
+}
+
+.logo-wrap img {
+  max-width: 160px;
+  height: auto;
+  display: block;
+}
+
+/* ========== ENQUIRY FORM ========== */
+.enquiry-form {
+  background: #fff;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+  width: 100%;
+  margin: 0;
+  box-sizing: border-box;
+  animation: fadeInUp 1.8s ease-in-out;
+
+}
+
+.enquiry-form h2 {
+  font-size: 22px;
+  font-weight: 700;
+  margin-bottom: 20px;
+  color: #111;
+  text-align: center;
+}
+
+.form-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  column-gap: 20px;
+  row-gap: 16px;
+}
+
+.form-group label {
+  display: block;
+  font-size: 14px;
+  font-weight: 600;
+  margin-bottom: 6px;
+  color: #333;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+  width: 100%;
+  padding: 10px 12px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  font-size: 14px;
+  outline: none;
+  box-sizing: border-box;
+  transition: border-color 0.3s ease;
+}
+
+.form-group input,
+.form-group select {
+  height: 42px;
+}
+
+.form-group select {
+  -webkit-appearance: none;
+  -moz-appearance: none;
+  appearance: none;
+  background-color: #fff;
+}
+
+.form-group textarea {
+  min-height: 90px;
+  resize: vertical;
+}
+
+.form-group.full-width {
+  grid-column: 1 / -1;
+}
+
+.enquiry-form button {
+  width: 100%;
+  padding: 12px;
+  background: #70ac95;
+  color: #fff;
+  font-size: 16px;
+  font-weight: 600;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background 0.3s ease;
+  margin-top: 10px;
+}
+
+.enquiry-form button:hover {
+  background: #34625a;
+}
+
+
+
+/* Responsive */
+@media screen and (max-width: 1024px) {
+  .form-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media screen and (max-width: 768px) {
+  .contact-container {
+    grid-template-columns: 1fr;
+  }
+  .form-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* Animation for "Give us a call" - Slide in from left */
+.contact-top h2 {
+  animation: slideInFromLeft 1s ease-out forwards;
+  opacity: 0;
+}
+
+/* Animation for "Our Philosophy" - Slide in from bottom */
+.philosophy-heading h2 {
+  animation: slideInFromBottom 1s ease-out 0.3s forwards;
+  opacity: 0;
+}
+
+/* Keyframes for animations */
+@keyframes slideInFromLeft {
+  from {
+    transform: translateX(-50px);
+    opacity: 0;
+  }
+  to {
+    transform: translateX(0);
+    opacity: 1;
+  }
+}
+
+@keyframes slideInFromBottom {
+  from {
+    transform: translateY(30px);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+/* Initial state */
+.animate-on-scroll {
+  opacity: 0;
+  transition: opacity 0.6s ease-out, transform 0.6s ease-out;
+}
+
+.animate-on-scroll.slide-in-left {
+  transform: translateX(-50px);
+}
+
+.animate-on-scroll.slide-in-bottom {
+  transform: translateY(30px);
+}
+
+.animate-on-scroll.animate {
+  opacity: 1;
+  transform: translate(0, 0);
+}
+
+/* Example usage in your CSS */
+body {
+  font-family: 'Roboto', 'Open Sans', sans-serif;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: 'Montserrat', 'Roboto Slab', serif;
+}
+
+.navbar {
+  font-family: 'Poppins', sans-serif;
+}
+
+/* For specific elements that need Inter font */
+.inter-font {
+  font-family: 'Inter', sans-serif;
+}
+
+/* ===== Fixed Enquire Now Button ===== */
+.enquire-btn {
+  position: fixed;
+  right: 0;
+  top: 50%;
+  transform: translateY(-50%) rotate(-90deg);
+  transform-origin: right center;
+  background-color: #fcb900;
+  color: #000;
+  font-weight: 600;
+  text-transform: uppercase;
+  text-decoration: none;
+  padding: 12px 25px;
+  border-radius: 8px 8px 0 0;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+  transition: all 0.3s ease;
+  z-index: 1000;
+  letter-spacing: 1px;
+}
+
+.enquire-btn:hover {
+  background-color: #000;
+  color: #fff;
+  transform: translateY(-50%) rotate(-90deg) scale(1.05);
+}
+
+/* ===== Animations ===== */
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes fadeInUp {
+  from { opacity: 0; transform: translateY(30px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes fadeInRight {
+  from { opacity: 0; transform: translateX(50px); }
+  to { opacity: 1; transform: translateX(0); }
+}
+
+@keyframes slideInLeft {
+  from { opacity: 0; transform: translateX(-50px); }
+  to { opacity: 1; transform: translateX(0); }
+}
+
+@keyframes slideInDown {
+  from { opacity: 0; transform: translateY(-50px); }
+  to { opacity: 1; transform: translateY(0); }
+}

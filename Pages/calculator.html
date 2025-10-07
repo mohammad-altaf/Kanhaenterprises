@@ -1,0 +1,133 @@
+<!-- ================= SAVINGS CALCULATOR SECTION ================= -->
+<section class="savings-calculator">
+  <div class="container">
+
+    <!-- Main Heading -->
+    <h2 class="calculator-heading">Savings Calculator</h2>
+
+    <div class="calculator-container">
+
+      <!-- Left: Calculator Form -->
+      <div class="calculator-form">
+        <h3>Basic Details</h3>
+        <p>* All fields are mandatory</p>
+
+        <form id="calculator">
+          <!-- Basic Details -->
+          <div class="form-section form-basic">
+            <label>Tarrif Type</label>
+            <div class="tariff-type-dropdown">
+              <input type="text" id="tariffTypeInput" name="tariffType" placeholder="Select Tarrif Type" autocomplete="off" required readonly>
+              <div class="tariff-type-list" id="tariffTypeList">
+                <div class="tariff-type-option">Residential</div>
+                <div class="tariff-type-option">Commercial</div>
+                <div class="tariff-type-option">Industrial</div>
+              </div>
+            </div>
+
+            <label>Avg. Monthly Bill (INR)</label>
+            <input type="number" placeholder="INR" required>
+
+            <label>Roof Area (Sq.Ft.)</label>
+            <input type="number" placeholder="Area" required>
+
+            <label>Area Pincode</label>
+            <input type="text" placeholder="Pincode" required>
+
+            <label>Sanctioned Load (kVA)</label>
+            <input type="number" placeholder="Load" required>
+          </div>
+
+          <!-- Loan Details (optional) -->
+          <div class="form-section form-loan" style="display:none;">
+            <label>Loan Amount Required (INR)</label>
+            <input type="number" placeholder="INR">
+
+            <label>Loan Tenure (Years)</label>
+            <input type="number" placeholder="Years">
+          </div>
+
+          <button type="submit" class="calculate-btn">CALCULATE</button>
+        </form>
+      </div>
+
+      <!-- Right: Result Display -->
+      <div class="calculator-result">
+        <!-- Filter Tabs -->
+        <div class="calculator-filter">
+          <button class="filter-btn active" data-filter="basic">Basic</button>
+          <button class="filter-btn" data-filter="loan">Loan Details</button>
+          <button class="filter-btn" data-filter="env">Environmental Impact</button>
+        </div>
+        <div class="result-basic result-active">
+          <div class="result-item">0 kWp<br><span>Solar Capacity</span></div>
+          <div class="result-item">INR 0 Lakhs<br><span>Price Range</span></div>
+          <div class="result-item">0 Years<br><span>Payback Period</span></div>
+        </div>
+
+        <div class="result-loan">
+          <div class="result-item">Initial Payment<br><span>INR</span></div>
+          <div class="result-item">No of Payments<br><span>Months</span></div>
+          <div class="result-item">EMI Per Month<br><span>INR</span></div>
+        </div>
+
+        <div class="result-env">
+          <div class="result-item">Cumulative CO2 Saved<br><span>kg</span></div>
+          <div class="result-item">Cumulative Equivalent Trees Planted<br><span>Nos</span></div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<script>
+// Tabs for Results
+const filterButtons = document.querySelectorAll('.filter-btn');
+const resultSections = {
+  basic: document.querySelector('.result-basic'),
+  loan: document.querySelector('.result-loan'),
+  env: document.querySelector('.result-env')
+};
+
+filterButtons.forEach(btn => {
+  btn.addEventListener('click', () => {
+    // Remove active class from all buttons
+    filterButtons.forEach(b => b.classList.remove('active'));
+    btn.classList.add('active');
+
+    // Show the correct result
+    const filter = btn.dataset.filter;
+    Object.keys(resultSections).forEach(key => {
+      resultSections[key].classList.remove('result-active');
+    });
+    resultSections[filter].classList.add('result-active');
+  });
+});
+
+// Tarrif Type Dropdown Logic
+const tariffInput = document.getElementById('tariffTypeInput');
+const tariffList = document.getElementById('tariffTypeList');
+const tariffOptions = tariffList.querySelectorAll('.tariff-type-option');
+
+tariffInput.addEventListener('click', () => {
+  tariffList.style.display = tariffList.style.display === 'block' ? 'none' : 'block';
+});
+
+tariffOptions.forEach(option => {
+  option.addEventListener('click', () => {
+    tariffInput.value = option.textContent;
+    tariffList.style.display = 'none';
+  });
+});
+
+// Hide dropdown when clicking outside
+document.addEventListener('click', (e) => {
+  if (!tariffInput.contains(e.target) && !tariffList.contains(e.target)) {
+    tariffList.style.display = 'none';
+  }
+});
+</script>
+
+
+<link rel="stylesheet" href="calculator.css"><link rel="stylesheet" href="calculator.css">

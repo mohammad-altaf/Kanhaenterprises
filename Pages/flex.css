@@ -1,0 +1,1192 @@
+/* ====================================
+  1. GLOBAL RESET & IMPORTS
+  ==================================== */
+
+/**
+ * Import Google Fonts
+ * Using Roboto with various weights for better typography
+ */
+@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;600;700&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* ====================================
+  2. HEADER & NAVIGATION
+  ==================================== */
+
+/**
+ * Main Header
+ * Fixed position to stay at the top of the viewport
+ * Uses flexbox for layout with space-between alignment
+ * Transparent background by default, changes on scroll
+ */
+header {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  padding: 20px 50px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  z-index: 1000;
+  transition: background-color 0.4s ease, padding 0.3s ease, box-shadow 0.3s ease;
+  background-color: transparent;
+}
+  
+/**
+ * Scrolled Header State
+ * Applies when user scrolls down the page
+ * Adds a semi-transparent dark background and subtle shadow
+ * Smooth transition for visual feedback
+ */
+header.scrolled {
+  background-color: rgba(0, 0, 0, 0.85);
+  padding: 12px 50px;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.25);
+  backdrop-filter: saturate(120%) blur(2px);
+}
+
+/**
+ * Logo Styling
+ * Branding element in the header
+ * Uses white color with letter spacing for better readability
+ */
+.logo {
+  flex: 0 1 auto;
+  font-size: 22px;
+  font-weight: bold;
+  color: white;
+  letter-spacing: 2px;
+  margin-right: 20px;
+}
+
+/**
+ * Main Navigation Container
+ * Uses flexbox for horizontal alignment
+ * Centers the navigation items with maximum width constraint
+ */
+.navbar {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  margin: 0 auto;
+  max-width: 1000px;
+}
+
+.navbar ul {
+  display: flex;
+  list-style: none;
+  gap: 10px;
+  margin: 0;
+  padding: 0;
+  align-items: center;
+}
+
+.navbar a {
+  color: white;
+  text-decoration: none;
+  font-size: 15px;
+  font-weight: 500;
+  padding: 8px 12px;
+  border-radius: 4px;
+  transition: all 0.3s ease;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  white-space: nowrap;
+}
+
+.navbar a:hover {
+  color: #f9d71c;
+  background-color: rgba(255, 255, 255, 0.1);
+}
+
+/* Special button styling */
+.navbar ul li:last-child {
+  margin-left: 20px;
+}
+
+.navbar ul li:last-child a {
+  background-color: #f9d71c;
+  color: #000;
+  font-weight: 600;
+  padding: 8px 20px;
+  border-radius: 25px;
+  transition: all 0.3s ease;
+}
+
+.navbar ul li:last-child a:hover {
+  background-color: #e6c619;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+  
+/* ====================================
+  3. RESPONSIVE ADJUSTMENTS - HEADER
+  ==================================== */
+/* 
+  Media Queries for responsive design
+  Adjusts header and navigation styles for different screen sizes
+  Ensures optimal viewing experience across devices
+*/
+@media (max-width: 1200px) {
+  .navbar a {
+    font-size: 14px;
+    padding: 6px 10px;
+  }
+  
+  .navbar ul li:last-child a {
+    padding: 6px 16px;
+    margin-left: 10px;
+  }
+}
+
+@media (max-width: 992px) {
+  header {
+    padding: 15px 30px;
+  }
+  
+  .navbar ul {
+    gap: 10px;
+  }
+  
+  .navbar a {
+    font-size: 13px;
+    padding: 5px 8px;
+  }
+  
+  .navbar ul li:last-child a {
+    padding: 5px 14px;
+    margin-left: 8px;
+  }
+}
+  
+/* ====================================
+  4. HERO SECTION
+  ==================================== */
+/*
+  Full-viewport hero section with background video
+  Uses flexbox for centering content
+  Minimum height ensures visibility on all devices
+*/
+.hero {
+  position: relative;
+  width: 100%;
+  height: 100vh;
+  min-height: 600px;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+  
+/**
+ * Hero Background Video
+ * Covers the entire hero section
+ * Maintains aspect ratio with object-fit: cover
+ * Positioned absolutely behind content
+ */
+#bg-video {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  z-index: -1;
+}
+
+/**
+ * Hero Content Container
+ * Contains all hero section text and buttons
+ * Uses z-index to appear above background video
+ * Responsive padding and max-width for content
+ */
+.hero-content {
+  position: relative;
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+  text-align: left;
+  color: white;
+  padding: 0 50px;
+  z-index: 2;
+}
+
+/* Hero Title */
+.hero-content h1 {
+  font-size: 3.5rem;
+  margin-bottom: 1rem;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+  line-height: 1.2;
+}
+
+/* Hero Subtitle */
+.hero-content p {
+  font-size: 1.5rem;
+  margin-bottom: 2rem;
+  text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.5);
+  max-width: 600px;
+}
+  
+/* ====================================
+  5. BUTTON STYLES
+  ==================================== */
+/*
+  Button component styles
+  Includes base styles, hover, and active states
+  Used for call-to-action elements throughout the site
+*/
+.get-quote-btn {
+  display: inline;
+  background: none;
+  color: #f9d71c;
+  font-weight: 600;
+  font-size: 15px;
+  padding: 0;
+  border: none;
+  text-decoration: none;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  transition: all 0.3s ease;
+  white-space: nowrap;
+  cursor: pointer;
+}
+
+.get-quote-btn:hover {
+  color: #ffffff;
+  transform: translateY(-2px);
+  text-decoration: none;
+}
+
+.get-quote-btn:active {
+  transform: translateY(0);
+  opacity: 0.9;
+}
+
+/* ====================================
+  6. ANIMATIONS
+  ==================================== */
+/*
+  Keyframe animations and animation classes
+  Used for entrance effects and interactive elements
+  All animations use hardware acceleration for smooth performance
+*/
+@keyframes fadeInDown {
+  from { 
+    opacity: 0; 
+    transform: translateY(-50px); 
+  }
+  to { 
+    opacity: 1; 
+    transform: translateY(0); 
+  }
+}
+
+@keyframes fadeInUp {
+  from { 
+    opacity: 0; 
+    transform: translateY(50px); 
+  }
+  to { 
+    opacity: 1; 
+    transform: translateY(0); 
+  }
+}
+
+@keyframes slideInLeft {
+  from {
+    opacity: 0;
+    transform: translateX(-60px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+/**
+ * Slide In Left Animation
+ * Slides element in from the left with fade
+ * Used for staggered content reveal
+ * Custom timing function for natural deceleration
+ */
+.slide-in-left {
+  animation: slideInLeft 1.2s cubic-bezier(0.23, 1, 0.32, 1) both;
+}
+
+/**
+ * Hero Title
+ * Large, bold heading with animation
+ * Uses uppercase text with letter spacing for emphasis
+ * Fades in from the top when page loads
+ */
+.hero-content h1 {
+  font-size: 60px;
+  font-weight: bold;
+  text-transform: uppercase;
+  letter-spacing: 3px;
+  margin-bottom: 20px;
+  animation: fadeInDown 1.5s ease;
+}
+
+/**
+ * Hero Subtitle/Quote
+ * Styled in italic with accent color
+ * Slightly delayed animation for visual interest
+ * Fades in from the bottom after the title
+ */
+.hero-content .quote {
+  font-size: 22px;
+  font-style: italic;
+  animation: fadeInUp 2s ease;
+  color: #f9d71c;
+}
+  
+
+/* ====================================
+  7. MOBILE NAVIGATION
+  ==================================== */
+/*
+  Mobile Navigation System
+  Includes hamburger menu, overlay, and slide-out panel
+  Optimized for touch interactions with appropriate hit targets
+  Uses z-index layering for proper stacking context
+*/
+
+/**
+ * Hamburger Menu Button
+ * Toggle button for mobile navigation
+ * Fixed position for consistent access
+ * Visual feedback on interaction
+ */
+.hamburger {
+  position: fixed;
+  top: 15px;
+  right: 20px;
+  background: #ffffff;
+  border-radius: 6px;
+  padding: 10px;
+  box-shadow: 0 3px 8px rgba(0,0,0,0.2);
+  cursor: pointer;
+  z-index: 1001;
+  display: none;
+}
+
+.hamburger i {
+  font-size: 1.5rem;
+  color: #1a531b;
+}
+
+/**
+ * Mobile Menu Overlay
+ * Semi-transparent backdrop when menu is open
+ * Prevents interaction with page content
+ * Smooth fade in/out transition
+ */
+.side-menu-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0,0,0,0.4);
+  opacity: 0;
+  visibility: hidden;
+  transition: all 0.3s ease;
+  z-index: 999;
+}
+
+/**
+ * Side Navigation Menu
+ * Slides in from the right side
+ * Contains site navigation links
+ * Scrollable if content exceeds viewport height
+ */
+.side-menu {
+  position: fixed;
+  top: 0;
+  right: -280px;
+  width: 280px;
+  height: 100%;
+  background: #fff;
+  box-shadow: -2px 0 5px rgba(0,0,0,0.1);
+  transition: right 0.3s ease;
+  z-index: 1000;
+  padding: 70px 20px 20px;
+  overflow-y: auto;
+}
+
+.side-menu.active {
+  right: 0;
+}
+
+.side-menu ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.side-menu li {
+  margin-bottom: 15px;
+  border-bottom: 1px solid #f0f0f0;
+}
+
+.side-menu a {
+  color: #333;
+  text-decoration: none;
+  font-size: 16px;
+  display: block;
+  padding: 12px 0;
+  transition: all 0.3s ease;
+}
+
+.side-menu a:hover {
+  color: #1a531b;
+  padding-left: 10px;
+}
+
+/* ====================================
+  8. MOBILE RESPONSIVE STYLES
+  ==================================== */
+/*
+  Breakpoint: 768px and below
+  Adjusts layout and typography for mobile devices
+  Optimizes touch targets and spacing for smaller screens
+  Ensures content remains accessible and readable
+*/
+@media (max-width: 768px) {
+  .hamburger {
+    display: block;
+  }
+  
+  .navbar {
+    display: none;
+  }
+  
+  /**
+   * Mobile Hero Title Adjustment
+   * Reduces font size for better mobile display
+   * Adjusts letter spacing for improved readability
+   * Maintains visual hierarchy on small screens
+   */
+  .hero-content h1 {
+    font-size: 2.5rem;
+    letter-spacing: 2px;
+  }
+  
+  .hero-content .quote {
+    font-size: 1.2rem;
+  }
+}
+
+  /* ======= HERO SECTION ======= */
+  .hero {
+position: relative;
+width: 100vw;
+left: 50%;
+right: 50%;
+margin-left: -50vw;
+margin-right: -50vw;
+height: 70vh;
+max-height: 600px;
+margin-top: 0;
+margin-bottom: 0;
+overflow: hidden;
+display: flex;
+align-items: center;
+justify-content: center;
+}
+  #bg-video {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    min-width: 100%;
+    min-height: 100%;
+    width: auto;
+    height: auto;
+    transform: translate(-50%, -50%);
+    z-index: 1;
+    object-fit: cover;
+  }
+
+  .hero-content {
+    position: relative;
+    z-index: 2;
+    padding: 0 20px;
+    max-width: 1200px;
+    margin: 0 auto;
+  }
+
+  .hero h1 {
+    font-size: 3.5rem;
+    margin-bottom: 1rem;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+  }
+
+  .hero .quote {
+    font-size: 1.5rem;
+    margin-bottom: 2rem;
+    text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.5);
+  }
+
+  .hero .get-quote-btn,
+  .hero .enquire-btn {
+    display: inline-block;
+    padding: 12px 30px;
+    margin: 10px;
+    border-radius: 30px;
+    text-decoration: none;
+    font-weight: 600;
+    transition: all 0.3s ease;
+  }
+
+  .hero .get-quote-btn {
+    background-color: #FFC72C;
+    color: rgb(13, 12, 12);
+    border: 2px solid #1a3423;
+    width: 12%;  /* Changed from 15% to auto */
+    display: inline-block;  /* Changed from block to inline-block */
+    margin: 10px 0;  /* Removed auto margin */
+    text-align: left;  /* Left align text */
+    white-space: nowrap;
+    padding: 12px 30px;  /* Added padding */
+    border-radius: 30px;  /* Added border-radius */
+    text-decoration: none;  /* Added text decoration */
+    font-weight: 600;  /* Added font weight */
+    position: relative;  /* For animation */
+    overflow: hidden;  /* For animation */
+    z-index: 1;  /* For animation */
+    transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);  /* Smooth transition */
+    animation: pulse 2s infinite;  /* Continuous pulse animation */
+  }
+  
+  /* Continuous pulse animation */
+  @keyframes pulse {
+    0% {
+      transform: scale(1);
+      box-shadow: 0 0 0 0 rgba(255, 199, 44, 0.7);
+    }
+    70% {
+      transform: scale(1.02);
+      box-shadow: 0 0 0 10px rgba(255, 199, 44, 0);
+    }
+    100% {
+      transform: scale(1);
+      box-shadow: 0 0 0 0 rgba(255, 199, 44, 0);
+    }
+  }
+  
+  /* Hover effect */
+  .hero .get-quote-btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+    background-color: #ffd95e;
+  }
+  
+  /* Ripple effect */
+  .hero .get-quote-btn::after {
+    content: '';
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 5px;
+    height: 5px;
+    background: rgba(255, 255, 255, 0.5);
+    opacity: 0;
+    border-radius: 100%;
+    transform: scale(1, 1) translate(-50%, -50%);
+    transform-origin: 50% 50%;
+  }
+  
+  .hero .get-quote-btn:focus:not(:active)::after {
+    animation: ripple 1s ease-out;
+  }
+  
+  @keyframes ripple {
+    0% {
+      transform: scale(0, 0);
+      opacity: 0.5;
+    }
+    100% {
+      transform: scale(30, 30);
+      opacity: 0;
+    }
+  }
+
+  .hero .enquire-btn {
+    background-color: transparent;
+    color: rgb(20, 19, 19);
+    border: 2px solid white;
+  }
+
+  .hero .get-quote-btn:hover {
+    background-color: #a8dfc6;
+    border-color: #2d6a4f;
+  }
+
+  .hero .enquire-btn:hover {
+    background-color: rgba(255, 255, 255, 0.1);
+  }
+
+  /* Mobile Responsive Styles */
+  @media (max-width: 768px) {
+    .hero {
+      height: 70vh;
+      max-height: 600px;
+    }
+
+    .hero h1 {
+      font-size: 2.2rem;
+      margin-bottom: 0.8rem;
+    }
+
+    .hero .quote {
+      font-size: 1.1rem;
+      margin-bottom: 1.5rem;
+    }
+
+    .hero .get-quote-btn,
+    .hero .enquire-btn {
+      padding: 10px 20px;
+      font-size: 0.9rem;
+      margin: 5px;
+    }
+
+    .hero-content {
+      padding: 0 15px;
+    }
+  }
+
+  @media (max-width: 480px) {
+    .hero {
+      height: 60vh;
+      max-height: 500px;
+    }
+
+    .hero h1 {
+      font-size: 1.8rem;
+    }
+
+    .hero .quote {
+      font-size: 1rem;
+      margin-bottom: 1.2rem;
+    }
+
+    .hero .get-quote-btn,
+    .hero .enquire-btn {
+      padding: 8px 16px;
+      font-size: 0.8rem;
+    }
+  }
+
+  /* ======= HAMBURGER MENU ======= */
+  .hamburger {
+    position: fixed;
+    top: 15px;
+    right: 20px;
+    background: #ffffff;
+    border-radius: 6px;
+    padding: 10px;
+    box-shadow: 0 3px 8px rgba(0,0,0,0.2);
+    cursor: pointer;
+    z-index: 1001;
+    display: none;
+  }
+  .hamburger i {
+    font-size: 1.5rem;
+    color: #1a531b;
+  }
+
+  /* Overlay */
+  .side-menu-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0,0,0,0.4);
+    opacity: 0;
+    visibility: hidden;
+    transition: all 0.3s ease;
+    z-index: 999;
+  }
+
+  /* Side Menu */
+  .side-menu {
+    position: fixed;
+    top: 0;
+    right: -280px;
+    width: 280px;
+    height: 100%;
+    background: #fff;
+    box-shadow: -2px 0 10px rgba(0,0,0,0.2);
+    transition: right 0.4s ease;
+    z-index: 1000;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+  }
+
+  /* Top Green Section */
+  .menu-top {
+    background: #d8f3dc;
+    text-align: center;
+    padding: 40px 20px;
+  }
+  .menu-logo {
+    width: 80px;
+    margin-bottom: 10px;
+  }
+  .menu-top h3 {
+    color: #1a531b;
+    margin-bottom: 15px;
+    font-weight: 600;
+  }
+  .connect-btn {
+    background: #1a531b;
+    color: #fff;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 25px;
+    cursor: pointer;
+    font-weight: 500;
+    transition: 0.3s;
+  }
+  .connect-btn:hover {
+    background: #2d6a4f;
+  }
+
+  /* Menu Links */
+  .menu-links {
+    display: flex;
+    flex-direction: column;
+    padding: 20px;
+  }
+  .menu-links a {
+    text-decoration: none;
+    color: #1a1a1a;
+    padding: 12px 0;
+    font-weight: 500;
+    border-bottom: 1px solid #eee;
+    transition: 0.3s;
+  }
+  .menu-links a:hover {
+    color: #2d6a4f;
+  }
+
+  /* Social Icons */
+  .menu-social {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    padding: 20px;
+    border-top: 1px solid #eee;
+  }
+  .menu-social a {
+    color: #1a531b;
+    font-size: 1.3rem;
+    transition: 0.3s;
+  }
+  .menu-social a:hover {
+    color: #2d6a4f;
+  }
+
+  /* Active states */
+  .side-menu.active { right: 0; }
+  .side-menu-overlay.active { opacity: 1; visibility: visible; }
+
+  /* Responsive visibility */
+  @media (max-width: 768px) {
+    .hamburger { display: block; }
+    header nav { display: none; } /* hide main nav in mobile */
+  }
+
+  /* Google Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap');
+
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+
+
+.navbar {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  margin: 0;
+  max-width: 100%;
+  padding: 0 10px;
+}
+
+.navbar ul {
+  list-style: none;
+  display: flex;
+  gap: 30px;
+  margin: 0;
+  padding: 0;
+  align-items: center;
+}
+
+.navbar a {
+  font-weight: 600;
+  color: #fff;
+  text-decoration: none;
+  font-family: 'Roboto', sans-serif;
+  font-size: 15px;
+  padding: 8px 0;
+  transition: color 0.3s;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  position: relative;
+  white-space: nowrap;
+}
+
+.navbar a:hover {
+  color: #f9d71c;
+  background-color: rgba(255, 255, 255, 0.1);
+}
+
+/* Get Quote button style */
+.navbar ul li:last-child {
+  margin-left: 10px;
+}
+
+.navbar ul li:last-child a,
+.navbar ul li:last-child a:link,
+.navbar ul li:last-child a:visited,
+.navbar ul li:last-child a:hover,
+.navbar ul li:last-child a:active {
+  background-color: #f9d71c;
+  color: #000000 !important;  /* Force black color with !important */
+  font-weight: 600;
+  padding: 8px 16px;  /* Reduced padding */
+  border-radius: 25px;
+  transition: all 0.3s ease;
+  margin-left: 5px;  /* Reduced left margin */
+  font-size: 13px;  /* Slightly smaller font for the button */
+  position: relative;
+  overflow: hidden;
+  z-index: 1;
+  animation: navPulse 2s infinite;  /* Continuous pulse animation */
+  box-shadow: 0 0 0 0 rgba(249, 215, 28, 0.7);
+}
+
+.navbar ul li:last-child a:hover {
+  background-color: #e6c619;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+  animation: none;  /* Stop animation on hover */
+}
+
+/* Navigation button pulse animation */
+@keyframes navPulse {
+  0% {
+    transform: scale(1);
+    box-shadow: 0 0 0 0 rgba(249, 215, 28, 0.7);
+  }
+  70% {
+    transform: scale(1.05);
+    box-shadow: 0 0 0 8px rgba(249, 215, 28, 0);
+  }
+  100% {
+    transform: scale(1);
+    box-shadow: 0 0 0 0 rgba(249, 215, 28, 0);
+  }
+}
+
+/* Header scroll effect */
+header.scrolled {
+  padding: 12px 50px;
+}
+
+/* Responsive adjustments */
+@media (max-width: 1200px) {
+  .navbar a {
+    font-size: 14px;
+    padding: 6px 10px;
+  }
+  
+  .navbar ul li:last-child a {
+    padding: 6px 16px;
+    margin-left: 10px;
+  }
+}
+
+@media (max-width: 992px) {
+  header {
+    padding: 15px 30px;
+  }
+  
+  .navbar ul {
+    gap: 10px;
+  }
+  
+  .navbar a {
+    font-size: 13px;
+    padding: 5px 8px;
+  }
+  
+  .navbar ul li:last-child a {
+    padding: 5px 14px;
+    margin-left: 8px;
+  }
+}
+
+/* Hero Section - Matches contact page banner height */
+.hero {
+  position: relative;
+  width: 100vw;
+  left: 50%;
+  right: 50%;
+  margin-left: -50vw;
+  margin-right: -50vw;
+  height: 70vh;
+  max-height: 600px;
+  margin-top: 0;
+  margin-bottom: 0;
+  color: white;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+
+/* Responsive adjustments */
+@media (max-width: 992px) {
+  .hero {
+    height: 60vh;
+    max-height: 500px;
+  }
+}
+
+@media (max-width: 768px) {
+  .hero {
+    height: 50vh;
+    max-height: 400px;
+  }
+}
+
+@media (max-width: 480px) {
+  .hero {
+    height: 40vh;
+    max-height: 350px;
+  }
+}
+
+#bg-video {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  z-index: -1;
+}
+
+.hero-content {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: left;
+  text-align: left;
+  color: white;
+  padding: 20px;
+}
+
+.hero-content h1 {
+  font-size: 3.5rem;
+  margin-bottom: 1rem;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+}
+
+.hero-content .quote {
+  font-size: 1.5rem;
+  max-width: 800px;
+  text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.7);
+  line-height: 1.4;
+  margin-bottom: 1.5rem;
+}
+
+.hero-cta-button {
+  display: inline;
+  color: #f9d71c;
+  font-size: 1.1rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  text-decoration: none;
+  transition: all 0.3s ease;
+  margin-top: 1rem;
+  letter-spacing: 0.5px;
+  line-height: 1.2;
+  white-space: nowrap;
+  padding: 0;
+  background: none;
+  border: none;
+}
+
+.hero-cta-button:hover {
+  color: #fff;
+  transform: translateY(-2px);
+}
+
+.hero-cta-button:active {
+  transform: translateY(0);
+  opacity: 0.9;
+}
+
+/* Main Title */
+.hero-content h1 {
+  font-size: 60px;
+  font-weight: bold;
+  color: #fff;
+  text-transform: uppercase;
+  letter-spacing: 3px;
+  margin-bottom: 20px;
+  animation: fadeInDown 1.5s ease;
+}
+
+/* Quote */
+.hero-content .quote {
+  font-size: 22px;
+  font-style: italic;
+  animation: fadeInUp 2s ease;
+  color: #f9d71c;
+}
+
+/* Animations */
+@keyframes fadeInDown {
+  from { opacity: 0; transform: translateY(-50px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes fadeInUp {
+  from { opacity: 0; transform: translateY(50px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.slide-in-left {
+  animation: slideInLeft 1.2s cubic-bezier(0.23, 1, 0.32, 1) both;
+}
+
+@keyframes slideInLeft {
+  from {
+    opacity: 0;
+    transform: translateX(-60px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+/* ===== Fixed Enquire Now Button ===== */
+.enquire-btn {
+  position: fixed;
+  right: 1%;
+  top: 50%;
+  transform: translateY(-50%) rotate(-90deg);
+  transform-origin: right center;
+  background-color: #fcb900;
+  color: #000;
+  font-weight: 600;
+  text-transform: uppercase;
+  text-decoration: none;
+  padding: 12px 25px;
+  border-radius: 8px 8px 0 0;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+  transition: all 0.3s ease;
+  z-index: 1000;
+  letter-spacing: 1px;
+}
+
+.enquire-btn:hover {
+  background-color: #000;
+  color: #fff;
+  transform: translateY(-50%) rotate(-90deg) scale(1.05);
+}
+
+
+
+/* Update the header styles for mobile */
+@media (max-width: 768px) {
+  /* Hide the main navigation in mobile */
+  .navbar {
+    display: none;
+  }
+
+  /* Style the header for mobile */
+  #header {
+    background-color: transparent;
+    transition: background-color 0.3s ease;
+    padding: 15px 0;
+  }
+
+  /* Dark background when scrolling */
+  #header.scrolled {
+    background-color: rgba(0, 0, 0, 0.9);
+    padding: 10px 0;
+  }
+
+  /* Position the logo and hamburger menu */
+  .header-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 20px;
+  }
+
+  /* Style the logo in mobile header */
+  .logo img {
+    height: 40px;
+    transition: all 0.3s ease;
+  }
+
+  #header.scrolled .logo img {
+    height: 35px;
+  }
+
+  /* Adjust the hamburger menu position */
+  .hamburger {
+    position: relative;
+    top: 0;
+    right: 0;
+    background: rgba(255, 255, 255, 0.9);
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+  }
+
+  #header.scrolled .hamburger {
+    background: rgba(255, 255, 255, 0.9);
+  }
+
+  .hamburger i {
+    color: #1a531b;
+  }
+
+  /* Ensure side menu overlay is on top of content */
+  .side-menu-overlay {
+    z-index: 998;
+  }
+
+  /* Adjust side menu z-index to appear above header */
+  .side-menu {
+    z-index: 999;
+  }
+}

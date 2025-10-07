@@ -1,0 +1,504 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <!-- Google Fonts - Yeh hamare website ke fonts hain jo Google Fonts se load hote hain -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Montserrat:wght@300;400;500;600;700&family=Open+Sans:wght@300;400;500;600;700&family=Poppins:wght@300;400;500;600;700&family=Roboto:wght@300;400;500;700&family=Roboto+Slab:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <!-- Meta tags for character encoding and responsive design -->
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact - Kanha Enterprises</title>
+  
+  <!-- CSS files -->
+  <link rel="stylesheet" href="contact.css">
+  <link rel="stylesheet" href="header.css">
+  <link rel="stylesheet" href="sidemenu.css">
+  <!-- Font Awesome icons ke liye -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  
+  <!-- JavaScript files - defer ka matlab page load hone ke baad chalega -->
+  <script src="hamburger-menu.js" defer></script>
+</head>
+<body>
+
+  <!-- ================= HEADER SECTION =================
+       Yeh hamara website ka top navigation bar hai jo har page par same rahega -->
+  <header id="header">
+    <div class="logo">
+      <img src="KE LOGO.png" alt="KANHA ENTERPRISE Logo" style="height:70px;">
+    </div>
+    <nav class="navbar">
+      <ul>
+        <li><a href="../index.html">Home</a></li>
+        <li><a href="aboutUs.html">About Us</a></li>
+        <li><a href="product.html">Products</a></li>
+        <li><a href="serviceo.html">Services</a></li>
+        <li><a href="projects.html">Projects</a></li>
+        <li><a href="client.html">Clients</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="contact.html" class="quote-btn">Get Quote</a></li>
+      </ul>
+    </nav>
+    
+    <!-- Hamburger Button -->
+    <div class="hamburger" onclick="toggleMenu()">
+      <i class="fas fa-bars"></i>
+    </div>
+  </header>
+
+  <!-- ================= SIDE MENU =================
+       Mobile view ke liye side menu jo toggle hoga -->
+  <div class="side-menu-overlay"></div>
+  <div class="side-menu">
+    <div class="side-logo">
+    <img src="KE LOGO.png" alt="KANHA ENTERPRISE Logo" style="height:70px; margin-bottom: 15px;">
+    </div>
+    <h3 class="side-menu-subheading">Your Trusted Partner in Quality</h3>
+    <a href="#contact-form" class="get-in-touch-btn" onclick="toggleMenu()">Get in Touch</a>
+    <ul>
+      <li><a href="../index.html">Home</a></li>
+      <li><a href="aboutUs.html">About Us</a></li>
+      <li><a href="product.html">Products</a></li>
+      <li><a href="serviceo.html">Services</a></li>
+      <li><a href="projects.html">Projects</a></li>
+      <li><a href="client.html">Clients</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+    <div class="menu-social">
+      <a href="#"><i class="fab fa-facebook-f"></i></a>
+      <a href="#"><i class="fab fa-instagram"></i></a>
+      <a href="#"><i class="fab fa-linkedin-in"></i></a>
+    </div>
+  </div>
+
+  <!-- ================= CONTACT BANNER =================
+       Yeh humara contact page ka top banner hai jisme ek image aur overlay text hai -->
+    
+  <div class="contact-banner">
+    <img src="banner.jpg" alt="Contact Banner">
+    <div class="banner-overlay">
+      <h1>CONTACT US</h1>
+      <p>We’re here to help you with clean energy solutions</p>
+      <link rel="stylesheet" href="enquirybtn.css">
+      <a href="contact.html" class="enquire-btn">Enquire Now</a>
+    </div>
+  </div>
+
+  <!-- ================= CONTACT SECTION =================
+       Is section mein contact form aur company details hain -->
+  <!-- ================= CONTACT SECTION =================
+       Is section mein contact form aur company details hain -->
+  <section class="contact-section">
+    <!-- Contact number section with animation -->
+    <div class="contact-top animate-on-scroll">
+      <h2>Give us a call on: <span class="blink-arrow">➜</span> +91 98765 43210</h2>
+    </div>
+
+    <div class="contact-container">
+      <!-- Left Side: Company Contact Information -->
+      <div class="contact-info">
+        <h3><strong>Get in Touch:</strong></h3>
+        <p class="email"><strong>Email:</strong> info@kanhaenterprises.in</p>
+
+        <h3>Our Office</h3>
+        <p><strong>Kanha Enterprises</strong></p>
+        <p>Central Plaza Colony, Kaastubra Nagar</p>
+        <p>Ratlam, Madhya Pradesh, India</p>
+        <p>PIN: 457001</p>
+
+        <p class="italic-text">
+          We can ensure reliability, low cost fares and most important, with safety and comfort in mind.<br>
+          Etiam sit amet convallis erat – class aptent taciti sociosqu ad litora torquent per conubia torquent!<br>
+          Maecenas gravida lacus. Lorem etiam sit amet convallis erat.
+        </p>
+
+        <!-- Social Media Icons - Humare social media links -->
+        <div class="social-icons">
+          <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+          <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+          <a href="#" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+        </div>
+
+        <div class="logo-wrap">
+          <img src="KE LOGO.png" alt="Kanha Enterprises Logo">
+        </div>
+      </div>
+
+      <!-- Right Side: Customer Enquiry Form -->
+      <div class="enquiry-form">
+        <!-- Form validation aur submission ke liye JavaScript use hua hai -->
+        <h2>Customer Enquiry Form</h2>
+        <form id="enquiryForm" onsubmit="return handleFormSubmit(event)">
+          <!-- Form ke saare fields yahan hain, grid layout mein arrange kiye gaye hain -->
+          <div class="form-grid">
+            <!-- Pehli row - Basic Information
+                 - Ye wo basic details hain jo har user se zaroor puchenge -->
+            <div class="form-group">
+              <label>Name <span class="required">*</span></label>
+              <input type="text" name="name" required>
+            </div>
+            <div class="form-group">
+              <label>Email <span class="required">*</span></label>
+              <input type="email" name="email" required>
+            </div>
+            <div class="form-group">
+              <label>Mobile <span class="required">*</span></label>
+              <input type="tel" name="mobile" required>
+            </div>
+
+            <!-- Doosri row - Location Details
+                 - User ka location jaanne ke liye fields -->
+            <div class="form-group">
+              <label>City <span class="required">*</span></label>
+              <input type="text" name="city" required>
+            </div>
+            <div class="form-group">
+              <label>Select State <span class="required">*</span></label>
+              <select required>
+                <option>Choose State</option>
+                <option>Madhya Pradesh</option>
+                <option>Maharashtra</option>
+                <option>Delhi</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label>Pin Code</label>
+              <input type="text" name="pincode">
+            </div>
+
+            <!-- Teesri row - Project Details
+                 - Solar panel installation se related details -->
+            <div class="form-group">
+              <label>Type Installation</label>
+              <input type="text" name="installation_type">
+            </div>
+            <div class="form-group">
+              <label>Capacity (KWp)</label>
+              <input type="text" name="capacity">
+            </div>
+            <div class="form-group">
+              <label>Area in Sq Ft</label>
+              <input type="text" name="area">
+            </div>
+
+            <!-- Chauthi row - Additional Information
+                 - Koi additional information jo user dena chahe -->
+            <div class="form-group">
+              <label>Avg Monthly Bill (INR)</label>
+              <input type="text" name="avg_bill">
+            </div>
+            <div class="form-group" style="grid-column: span 2;">
+              <label>Description</label>
+              <textarea rows="3" name="description"></textarea>
+            </div>
+          </div>
+          <button type="submit">Submit</button>
+        </form>
+        <!-- Inline CSS for form validation and toast messages -->
+        <style>
+          /* Required field indicator ke liye style */
+          .required {
+            color: #ff0000;
+            margin-left: 4px;
+          }
+          .toast {
+            position: fixed;
+            top: 20px;
+            right: 20px;
+            background-color: #4CAF50;
+            color: white;
+            padding: 15px 25px;
+            border-radius: 4px;
+            display: none;
+            z-index: 1000;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+            transition: all 0.3s ease;
+            max-width: 350px;
+            display: flex;
+            align-items: center;
+            transform: translateX(120%);
+          }
+          .toast.show {
+            display: flex;
+            transform: translateX(0);
+          }
+          .toast.error {
+            background-color: #f44336;
+          }
+          .toast i {
+            margin-right: 10px;
+            font-size: 1.2em;
+          }
+          .error {
+            border: 1px solid #ff4444 !important;
+          }
+        </style>
+        <div id="toast" class="toast"></div>
+        <!-- Form validation aur submission ke liye JavaScript code -->
+        <script>
+          /**
+           * Toast message dikhane ke liye function
+           * @param {string} message - Dikhane wala message
+           * @param {boolean} isError - Agar error message hai to true karein
+           */
+          function showToast(message, isError = false) {
+            const toast = document.getElementById('toast');
+            const icon = isError ? '<i class="fas fa-exclamation-circle"></i>' : '<i class="fas fa-check-circle"></i>';
+            
+            toast.innerHTML = icon + ' ' + message;
+            toast.className = isError ? 'toast error show' : 'toast show';
+            
+            // Hide after 5 seconds
+            setTimeout(() => {
+              toast.className = 'toast';
+            }, 5000);
+          }
+
+          /**
+           * Form validation ka function
+           * @param {HTMLElement} form - Form element jisko validate karna hai
+           * @returns {boolean} - true agar sab required fields fill hain, warna false
+           */
+          function validateForm(form) {
+            let isValid = true;
+            const requiredFields = form.querySelectorAll('[required]');
+            
+            // Pehle saare error states ko hatao
+            requiredFields.forEach(field => {
+              field.classList.remove('error');
+            });
+            
+            // Ab check karo har required field ko
+            requiredFields.forEach(field => {
+              if (!field.value.trim()) {
+                field.classList.add('error');
+                isValid = false;
+              }
+            });
+            
+            return isValid;
+          }
+
+          /**
+           * Form submission handle karne wala function
+           * @param {Event} event - Form submit event
+           * @returns {boolean} - Form submission status
+           */
+          async function handleFormSubmit(event) {
+            event.preventDefault();
+            const form = event.target;
+            
+            // Pehle form validate karo
+            if (!validateForm(form)) {
+              showToast('Kripya * wale sabhi fields bharain', true);
+              return false;
+            }
+            
+            // Loading state dikhane ke liye
+            const submitButton = form.querySelector('button[type="submit"]');
+            const originalButtonText = submitButton.innerHTML;
+            submitButton.disabled = true;
+            submitButton.innerHTML = '<i class="fas fa-spinner fa-spin"></i> Bheja ja raha hai...';
+            
+            // Get form data
+            const formData = {
+              name: form.name.value,
+              email: form.email.value,
+              mobile: form.mobile.value,
+              city: form.city.value,
+              state: form.querySelector('select').value,
+              pincode: form.pincode.value,
+              installation_type: form.installation_type.value,
+              capacity: form.capacity.value,
+              area: form.area.value,
+              avg_bill: form.avg_bill.value,
+              description: form.description.value
+            };
+
+            try {
+              // Google Apps Script web app URL jahan data submit hoga
+              const webAppUrl = 'https://script.google.com/macros/s/AKfycbwpOI9wVWLL-I2dPw8dkjNh9YsPQmzbapuLYKL_LHJYGe55ECcTWYMpduZtE5NWnvdI/exec';
+              
+              // Loading animation ke liye minimum time (2 seconds)
+              const minLoadingTime = 2000;
+              const startTime = Date.now();
+              
+              // Form data ko server par bhejne ke liye fetch API use kiya gaya hai
+              const response = await fetch(webAppUrl, {
+                method: 'POST',
+                mode: 'no-cors',
+                headers: {
+                  'Content-Type': 'application/json',
+                },
+                body: JSON.stringify(formData)
+              });
+              
+              // Loading animation ko minimum time tak dikhane ke liye
+              const elapsedTime = Date.now() - startTime;
+              const remainingTime = Math.max(0, minLoadingTime - elapsedTime);
+              
+              // Remaining time ka wait karo
+              await new Promise(resolve => setTimeout(resolve, remainingTime));
+              
+              // Success message dikhao aur form ko reset karo
+              showToast('Dhanyawaad! Aapka enquiry submit ho gaya hai.');
+              form.reset();
+              
+            } catch (error) {
+              console.error('Error:', error);
+              showToast('Form submit karne mein error aaya hai. Kripya phir se try karein.', true);
+            } finally {
+              // Button ko wapas original state mein lao
+              if (submitButton) {
+                submitButton.disabled = false;
+                submitButton.innerHTML = 'Submit';
+              }
+            }
+          }
+          </script>
+      </div>
+    </div>
+    
+  </section>
+
+  <script src="animationscript.js"></script>
+</body>
+</html>
+
+
+<div class="philosophy-heading contact-top animate-on-scroll">
+      <h2>Why Choose Us <span class="blink-arrow">➜</span></h2>
+    </div>
+
+<section class="features-section">
+  <div class="features-container">
+    <link rel="stylesheet" href="feature.css">
+
+    <!-- Feature 1 -->
+    <div class="feature-box">
+      <img src="satisfaction.png" alt="Customer Delight" class="feature-icon">
+      <h3 class="feature-title">Customer Delight</h3>
+      <p class="feature-subtitle">We strive to deliver excellence in every aspect, ensuring complete satisfaction for our customers.</p>
+    </div>
+
+    <!-- Feature 2 -->
+    <div class="feature-box">
+      <img src="trust.png" alt="Trust" class="feature-icon">
+      <h3 class="feature-title">Trust</h3>
+      <p class="feature-subtitle">The foundation of all our relationships with clients, partners, and stakeholders.</p>
+    </div>
+
+    <!-- Feature 3 -->
+    <div class="feature-box">
+      <img src="quality-assurance.png" alt="Quality & Safety" class="feature-icon">
+      <h3 class="feature-title">Quality & Safety</h3>
+      <p class="feature-subtitle">An uncompromising principle that defines our operations and services.</p>
+    </div>
+
+    <!-- Feature 4 -->
+    <div class="feature-box">
+      <img src="sustainable.png" alt="Sustainability" class="feature-icon">
+      <h3 class="feature-title">Sustainability</h3>
+      <p class="feature-subtitle">Our long-term goal, driving us to create solutions that benefit both people and the planet.</p>
+    </div>
+
+    <!-- Feature 5 -->
+    <div class="feature-box">
+      <img src="ethics.png" alt="Ethics & Integrity" class="feature-icon">
+      <h3 class="feature-title">Ethics & Integrity</h3>
+      <p class="feature-subtitle">The guiding values that shape our actions and strengthen our existence.</p>
+    </div>
+
+    <!-- Feature 6 -->
+    <div class="feature-box">
+      <img src="progress.png" alt="RISE Philosophy" class="feature-icon">
+      <h3 class="feature-title">RISE Philosophy</h3>
+      <p class="feature-subtitle">Focused on People, Planet, and Profit to create a balanced and sustainable future.</p>
+    </div>
+
+  </div>
+</section>
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>KANHA ENTERPRISE Footer</title>
+  <link rel="stylesheet" href="footer.css">
+  <!-- FontAwesome for icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+
+  <!-- Footer Section -->
+  <footer class="footer">
+    <div class="footer-overlay">
+      <div class="footer-container">
+        
+        <!-- Company Info -->
+        <div class="footer-about">
+          <h2>KANHA ENTERPRISE</h2>
+          <p>KANHA ENTERPRISE is one of the emerging Renewable Energy developer players in India catering to the country’s top renewable corporates.</p>
+
+          <div class="footer-socials">
+            <a href="https://facebook.com/kanhaenterprise" class="social-circle" target="_blank" rel="noopener" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+            <a href="https://instagram.com/kanhaenterprise" class="social-circle" target="_blank" rel="noopener" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+            <a href="https://x.com/kanhaenterprise" class="social-circle" target="_blank" rel="noopener" aria-label="X"><i class="fab fa-x-twitter"></i></a>
+            <a href="https://linkedin.com/company/kanhaenterprise" class="social-circle" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+          </div>
+        </div>
+
+
+        <!-- Useful Links -->
+        <div class="footer-links">
+          <h3>Useful Links</h3>
+          <ul>
+            <li><a href="home.html">Home</a></li>
+            <li><a href="#">Blog</a></li>
+            <li><a href="#">About Us</a></li>
+            <li><a href="#">Services</a></li>
+            <li><a href="#">Clients</a></li>
+            <li><a href="#">Contact</a></li>
+            <li><a href="#">Renewable Energy</a></li>
+          </ul>
+        </div>
+
+        <!-- Contact Info -->
+        <div class="footer-contact">
+          <h3>Our Office</h3>
+          <p>Central Plaza Colony, Kaastubra Nagar</p>
+          <p>Ratlam, Madhya Pradesh, India</p>
+          <p>PIN: 457001</p>
+          <p><i class="fa-solid fa-phone"></i> +91-700075898</p>
+          <p><i class="fa-solid fa-envelope"></i> info@kanhaenterprise.in</p>
+        </div>
+
+      </div>
+
+      <div class="footer-bottom">
+        <p>© 2025 KANHA ENTERPRISE. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+// Header scroll effect
+// Header scroll effect
+window.addEventListener('scroll', function() {
+  const header = document.getElementById('header');
+  const scrollPosition = window.scrollY;
+  
+  // Add/remove scrolled class based on scroll position
+  if (scrollPosition > 100) {
+    header.classList.add('scrolled');
+  } else {
+    header.classList.remove('scrolled');
+  }
+});
+</script>
+
+</body>
+</html>
+
